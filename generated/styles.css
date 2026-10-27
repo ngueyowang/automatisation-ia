@@ -1,88 +1,84 @@
-/* Reset basique */
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
+/* Reset simple */
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 /* Fond de page */
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    background: #f0f2f5;
     height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-/* Conteneur du formulaire */
+/* Container du formulaire */
 .login-container {
-    background: #ffffff;
+    background: #fff;
     padding: 2rem;
     border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
     width: 100%;
     max-width: 360px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    text-align: center;
 }
 
 /* Titre */
 .login-container h2 {
+    text-align: center;
     margin-bottom: 1.5rem;
-    color: #333333;
+    color: #333;
 }
 
 /* Groupes de champs */
 .form-group {
     margin-bottom: 1rem;
-    text-align: left;
 }
 
 /* Labels */
 .form-group label {
     display: block;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.5rem;
+    color: #555;
     font-size: 0.9rem;
-    color: #555555;
 }
 
 /* Inputs */
 .form-group input {
     width: 100%;
-    padding: 0.6rem 0.8rem;
-    border: 1px solid #cccccc;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
     border-radius: 4px;
     font-size: 1rem;
     transition: border-color 0.2s;
 }
 
 .form-group input:focus {
-    border-color: #74ebd5;
+    border-color: #0066ff;
     outline: none;
 }
 
 /* Bouton */
 button {
     width: 100%;
-    padding: 0.8rem;
-    margin-top: 0.5rem;
-    background-color: #74ebd5;
+    padding: 0.75rem;
+    background: #0066ff;
+    color: #fff;
     border: none;
     border-radius: 4px;
     font-size: 1rem;
-    color: #ffffff;
     cursor: pointer;
-    transition: background-color 0.2s;
+    transition: background 0.2s;
 }
 
 button:hover {
-    background-color: #5ac1b2;
+    background: #0052cc;
 }
 
-/* Responsive */
-@media (max-width: 400px) {
+/* Adaptation mobile */
+@media (max-width: 480px) {
     .login-container {
         padding: 1.5rem;
     }
