@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Solutions - Transformation Digitale</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⬢</span>
+                <span class="logo-text">Apex<span class="accent">Solutions</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#apropos">À Propos</a>
+                <a href="#realisations">Réalisations</a>
+                <a href="#contact">Contact</a>
+                <a href="#cta" class="btn-nav">Devis Gratuit</a>
+            </div>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Disponible pour de nouveaux projets
+                </div>
+                <h1 class="hero-title">
+                    Transformez votre vision en <span class="gradient-text">réalité digitale</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Nous concevons des solutions web innovantes qui propulsent votre entreprise vers le succès. Performance, élégance et fiabilité au service de votre croissance.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">
+                        Démarrer un projet
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#services" class="btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M10 8l6 4-6 4V8z"/>
+                        </svg>
+                        Découvrir nos services
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="window-dot red"></span>
+                        <span class="window-dot yellow"></span>
+                        <span class="window-dot green"></span>
+                        <span class="window-title">apex-solutions.ts</span>
+                    </div>
+                    <div class="window-body">
+                        <pre><code><span class="code-keyword">const</span> <span class="code-var">success</span> = <span class="code-keyword">async</span> () => {
+  <span class="code-keyword">const</span> <span class="code-var">strategy</span> = <span class="code-keyword">await</span> <span class="code-fn">analyze</span>(<span class="code-var">market</span>);
+  
+  <span class="code-keyword">if</span> (<span class="code-var">strategy</span>.<span class="code-prop">growth</span> > <span class="code-num">0.85</span>) {
+    <span class="code-keyword">return</span> <span class="code-fn">deploy</span>({
+      <span class="code-prop">innovation</span>: <span class="code-str">'total'</span>,
+      <span class="code-prop">performance</span>: <span class="code-num">99.9</span>,
+      <span class="code-prop">satisfaction</span>: <span class="code-str">'excellente'</span>
+    });
+  }
+};</code></pre>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <div class="card-icon">📈</div>
+                    <div class="card-info">
+                        <span class="card-label">Croissance</span>
+                        <span class="card-value">+245%</span>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">⚡</div>
+                    <div class="card-info">
+                        <span class="card-label">Performance</span>
+                        <span class="card-value">99.9%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUSTED BY -->
+        <section class="trusted-section">
+            <p class="trusted-label">Ils nous font confiance</p>
+            <div class="trusted-logos">
+                <div class="logo-item">TechCorp</div>
+                <div class="logo-item">InnovateLab</div>
+                <div class="logo-item">DigitalFirst</div>
+                <div class="logo-item">CloudScale</div>
+                <div class="logo-item">NextGen</div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="services-section">
+            <div class="section-header">
+                <span class="section-tag">Nos Expertises</span>
+                <h2 class="section-title">Des solutions complètes<br>pour chaque besoin</h2>
+                <p class="section-desc">De la conception à la mise en production, nous couvrons l'ensemble de la chaîne de valeur digitale.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Architecture Logicielle</h3>
+                    <p>Conception de systèmes robustes et évolutifs, adaptés à votre infrastructure existante et aux défis futurs.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-badge">Populaire</div>
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="3" y1="9" x2="21" y2="9"/>
+                            <line x1="9" y1="21" x2="9" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p>Applications web modernes, performantes et sécurisées. React, Node.js, microservices et plus encore.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Infrastructure cloud, CI/CD, conteneurisation et monitoring pour une livraison continue et fiable.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Sécurité & Conformité</h3>
+                    <p>Audits de sécurité, RGPD, authentification robuste et protection des données sensibles.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </div>
+                    <h3>UX/UI Design</h3>
+                    <p>Interfaces intuitives et expériences utilisateur mémorables, centrées sur vos utilisateurs.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3>Data & Analytics</h3>
+                    <p>Tableaux de bord, intelligence artificielle et analyse prédictive pour des décisions éclairées.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT / STATS -->
+        <section id="apropos" class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-tag">À Propos de Nous</span>
+                    <h2 class="section-title">15 ans d'expertise,<br>une vision orientée résultats</h2>
+                    <p class="about-desc">
+                        Fondée en 2010, Apex Solutions accompagne les entreprises de toutes tailles dans leur transformation digitale. 
+                        Notre équipe de 45 experts combine créativité et rigueur technique pour livrer des solutions qui font la différence.
+                    </p>
+                    <ul class="about-features">
+                        <li>
+                            <span class="check-icon">✓</span>
+                            Méthodologie agile et transparente
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            Support 24/7 et maintenance proactive
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            Certifications ISO 27001 et SOC 2
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            Engagement de résultats contractuel
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn-primary">
+                        Parlons de votre projet
+                    </a>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">250+</span>
+                        <span class="stat-label">Projets livrés</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction client</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">45</span>
+                        <span class="stat-label">Experts dédiés</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">Pays couverts</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="process-section">
+            <div class="section-header">
+                <span class="section-tag">Notre Méthode</span>
+                <h2 class="section-title">Un processus éprouvé<br>pour des résultats garantis</h2>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Discovery</h3>
+                    <p>Analyse approfondie de vos besoins, contraintes et objectifs métier.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Conception</h3>
+                    <p>Architecture technique, maquettes et prototypage rapide.</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Développement</h3>
+                    <p>Implémentation itérative avec démonstrations bi-hebdomadaires.</p>
+                </div>
+                <div class="step-connector"></div>
+                    <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>Lancement</h3>
+                    <p>Déploiement, formation et suivi post-mise en production.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials-section">
+            <div class="section-header">
+                <span class="section-tag">Témoignages</span>
+                <h2 class="section-title">Ce que disent nos clients</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Apex Solutions a transformé notre plateforme e-commerce. Le trafic a augmenté de 300% en 6 mois. Une équipe réactive et un niveau d'expertise impressionnant."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <span class="author-name">Marie Chen</span>
+                            <span class="author-role">CEO, FashionHub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Leur approche méthodique et leur transparence ont fait toute la différence. Le projet a été livré dans les temps et sous le budget prévu. Je recommande vivement."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JD</div>
+                        <div class="author-info">
+                            <span class="author-name">Jean Dupont</span>
+                            <span class="author-role">CTO, FinTechPro</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Une collaboration excellente du premier contact au support post-lancement. Ils ont compris notre métier et ont proposé des solutions que nous n'avions même pas envisagées."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SL</div>
+                        <div class="author-info">
+                            <span class="author-name">Sophie Laurent</span>
+                            <span class="author-role">Directrice Digitale, HealthCare+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section id="cta" class="cta-section">
+            <div class="cta-content">
+                <h2 class="cta-title">Prêt à propulser votre entreprise ?</h2>
+                <p class="cta-desc">
+                    Discutons de votre projet et découvrons ensemble comment nous pouvons créer de la valeur pour votre business.
+                </p>
+                <div class="cta-actions">
+                    <a href="#contact" class="btn-primary large">
+                        Réserver un appel gratuit
+                    </a>
+                    <a href="mailto:contact@apexsolutions.fr" class="btn-ghost">
+                        contact@apexsolutions.fr
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Contactez-nous</h2>
+                    <p class="contact-desc">
+                        Notre équipe vous répond sous 24h ouvrées. N'hésitez pas à nous joindre pour toute question ou demande de devis.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <span class="contact-label">Adresse</span>
+                                <span class="contact-value">123 Avenue de l'Innovation, 75008 Paris</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">contact@apexsolutions.fr</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <span class="contact-label">Téléphone</span>
+                                <span class="contact-value">+33 1 23 45 67 89</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-text">
+                                <span class="contact-label">Horaires</span>
+                                <span class="contact-value">Lun-Ven : 9h-18h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required placeholder="Jean Dupont">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adresse email *</label>
+                            <input type="email" id="email" name="email" required placeholder="jean@entreprise.fr">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Entreprise</label>
+                            <input type="text" id="company" name="company" placeholder="Nom de votre entreprise">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Budget estimé</label>
+                            <select id="budget" name="budget">
+                                <option value="">Sélectionnez une plage</option>
+                                <option value="10-25k">10k - 25k €</option>
+                                <option value="25-50k">25k - 50k €</option>
+                                <option value="50-100k">50k - 100k €</option>
+                                <option value="100k+">Plus de 100k €</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Votre message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Décrivez brièvement votre projet..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary full-width">
+                            Envoyer le message
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        
+                        <p class="form-note">
+                            En soumettant ce formulaire, vous acceptez notre politique de confidentialité.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">⬢</span>
+                        <span class="logo-text">Apex<span class="accent">Solutions</span></span>
+                    </div>
+                    <p class="footer-desc">
+                        Votre partenaire de confiance pour la transformation digitale. Excellence technique et engagement humain.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="#">Développement Web</a>
+                        <a href="#">Cloud & DevOps</a>
+                        <a href="#">UX/UI Design</a>
+                        <a href="#">Data & Analytics</a>
+                        <a href="#">Sécurité</a>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Entreprise</h4>
+                        <a href="#">À propos</a>
+                        <a href="#">Carrières</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Partenaires</a>
+                        <a href="#">Presse</a>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Ressources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">Support</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Études de cas</a>
+                        <a href="#">Webinaires</a>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Légal</h4>
+                        <a href="#">Mentions légales</a>
+                        <a href="#">Politique de confidentialité</a>
+                        <a href="#">CGV</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Apex Solutions. Tous droits réservés.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">CGU</a>
+                    <a href="#">Accessibilité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
