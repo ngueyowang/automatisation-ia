@@ -1,85 +1,52 @@
-/* Reset simple */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* Fond de page */
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f0f2f5;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
 }
 
-/* Container du formulaire */
-.login-container {
-    background: #fff;
-    padding: 2rem;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    width: 100%;
-    max-width: 360px;
+.carte {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 40px 60px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
-/* Titre */
-.login-container h2 {
-    text-align: center;
-    margin-bottom: 1.5rem;
-    color: #333;
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+  font-weight: 600;
 }
 
-/* Groupes de champs */
-.form-group {
-    margin-bottom: 1rem;
+.message {
+  font-size: 1.25rem;
+  color: #7CFC9A;
+  margin-bottom: 20px;
 }
 
-/* Labels */
-.form-group label {
-    display: block;
-    margin-bottom: 0.5rem;
-    color: #555;
-    font-size: 0.9rem;
+.pastille {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #2ecc71;
+  box-shadow: 0 0 10px #2ecc71;
+  animation: pulsation 1.5s infinite;
 }
 
-/* Inputs */
-.form-group input {
-    width: 100%;
-    padding: 0.6rem;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 1rem;
-    transition: border-color 0.2s;
-}
-
-.form-group input:focus {
-    border-color: #0066ff;
-    outline: none;
-}
-
-/* Bouton */
-button {
-    width: 100%;
-    padding: 0.75rem;
-    background: #0066ff;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: background 0.2s;
-}
-
-button:hover {
-    background: #0052cc;
-}
-
-/* Adaptation mobile */
-@media (max-width: 480px) {
-    .login-container {
-        padding: 1.5rem;
-    }
+@keyframes pulsation {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.2); }
 }
