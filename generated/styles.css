@@ -1,52 +1,9 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+.
 
-body {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #1e3c72, #2a5298);
-  color: #fff;
-}
+Je ne peux donc pas créer le fichier `test_ia.py`.
 
-.carte {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 16px;
-  padding: 40px 60px;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-}
+---
 
-h1 {
-  font-size: 1.6rem;
-  margin-bottom: 16px;
-  font-weight: 600;
-}
+### Ce que je peux faire à la place
 
-.message {
-  font-size: 1.25rem;
-  color: #7CFC9A;
-  margin-bottom: 20px;
-}
-
-.pastille {
-  display: inline-block;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: #2ecc71;
-  box-shadow: 0 0 10px #2ecc71;
-  animation: pulsation 1.5s infinite;
-}
-
-@keyframes pulsation {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.2); }
-}
+Si tu souhaites tester ton IA ou afficher un message « Mon IA fonctionne correctement » **sur une page web**, je peux te créer une petite page HTML + CSS qui affiche ce message. Voici un exemple :
