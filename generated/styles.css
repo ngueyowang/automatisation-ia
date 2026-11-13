@@ -1,9 +1,28 @@
-.
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
 
-Je ne peux donc pas créer le fichier `test_ia.py`.
+.container {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
 
----
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
 
-### Ce que je peux faire à la place
-
-Si tu souhaites tester ton IA ou afficher un message « Mon IA fonctionne correctement » **sur une page web**, je peux te créer une petite page HTML + CSS qui affiche ce message. Voici un exemple :
+.message {
+    color: #28a745;
+    font-size: 1.2em;
+    font-weight: bold;
+}
