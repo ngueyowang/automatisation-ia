@@ -3,82 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexaTech - Solutions Numériques</title>
+    <title>NovaTech - Solutions Innovantes</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header class="header">
-        <nav class="navbar container">
-            <div class="logo">
-                <span class="logo-icon">⚡</span>
-                <span class="logo-text">NexaTech</span>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#a-propos" class="nav-link">À Propos</a></li>
-                <li><a href="#equipe" class="nav-link">Équipe</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <button class="btn btn-primary">Commencer</button>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
+        <div class="container header-content">
+            <a href="#" class="logo">NovaTech</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="btn btn-primary">Devis Gratuit</button>
+        </div>
     </header>
 
     <main>
         <!-- Section Hero -->
         <section id="accueil" class="hero">
-            <div class="hero-background"></div>
             <div class="container hero-content">
                 <div class="hero-text">
-                    <h1 class="hero-title">Transformez votre <span class="highlight">entreprise</span> avec le numérique</h1>
-                    <p class="hero-subtitle">Nous concevons des solutions technologiques sur mesure pour propulser votre croissance et optimiser vos processus métier.</p>
-                    <div class="hero-buttons">
-                        <button class="btn btn-primary btn-lg">Découvrir nos services</button>
-                        <button class="btn btn-secondary btn-lg">Nous contacter</button>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <span class="stat-number">150+</span>
-                            <span class="stat-label">Clients satisfaits</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">12</span>
-                            <span class="stat-label">Années d'expérience</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">98%</span>
-                            <span class="stat-label">Taux de satisfaction</span>
-                        </div>
+                    <h1>Transformez votre vision en réalité digitale</h1>
+                    <p>NovaTech conçoit des solutions technologiques sur mesure pour propulser votre entreprise vers l'avenir. Innovation, performance et fiabilité au service de votre croissance.</p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary">Découvrir nos services</a>
+                        <a href="#contact" class="btn btn-secondary">Nous contacter</a>
                     </div>
                 </div>
-                <div class="hero-visual">
-                    <div class="visual-card">
-                        <div class="card-content">
-                            <div class="card-icon">💻</div>
-                            <h3>Développement Web</h3>
-                            <p>Applications modernes et performantes</p>
-                        </div>
-                    </div>
-                    <div class="visual-card card-2">
-                        <div class="card-content">
-                            <div class="card-icon">📱</div>
-                            <h3>Applications Mobile</h3>
-                            <p>Expériences utilisateur exceptionnelles</p>
-                        </div>
-                    </div>
-                    <div class="visual-card card-3">
-                        <div class="card-content">
-                            <div class="card-icon">☁️</div>
-                            <h3>Cloud & Infrastructure</h3>
-                            <p>Solutions scalables et sécurisées</p>
-                        </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <span>🚀</span>
                     </div>
                 </div>
             </div>
@@ -88,312 +47,104 @@
         <section id="services" class="services">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Nos Services</span>
-                    <h2 class="section-title">Solutions complètes pour votre transformation digitale</h2>
-                    <p class="section-description">De la conception à la maintenance, nous accompagnons votre entreprise à chaque étape de son parcours numérique.</p>
+                    <h2>Nos Services</h2>
+                    <p>Des solutions complètes pour tous vos besoins numériques</p>
                 </div>
                 <div class="services-grid">
-                    <div class="service-card" data-tilt>
-                        <div class="service-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                                <line x1="3" y1="9" x2="21" y2="9"></line>
-                                <line x1="9" y1="21" x2="9" y2="9"></line>
-                            </svg>
-                        </div>
-                        <h3 class="service-title">Développement Web</h3>
-                        <p class="service-description">Sites vitrines, e-commerce et applications web sur mesure avec les technologies les plus récentes.</p>
-                        <ul class="service-features">
-                            <li>React & Vue.js</li>
-                            <li>API REST & GraphQL</li>
-                            <li>Optimisation SEO</li>
-                        </ul>
-                        <a href="#" class="service-link">En savoir plus →</a>
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Développement Web</h3>
+                        <p>Applications web performantes et scalables, adaptées à vos besoins spécifiques et aux dernières technologies du marché.</p>
                     </div>
-                    <div class="service-card" data-tilt>
-                        <div class="service-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                            </svg>
-                        </div>
-                        <h3 class="service-title">Applications Mobile</h3>
-                        <p class="service-description">Applications iOS et Android natives ou hybrides pour une expérience utilisateur fluide.</p>
-                        <ul class="service-features">
-                            <li>Flutter & React Native</li>
-                            <li>Swift & Kotlin</li>
-                            <li>Pousse & Notifications</li>
-                        </ul>
-                        <a href="#" class="service-link">En savoir plus →</a>
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Applications Mobiles</h3>
+                        <p>Des apps iOS et Android intuitives qui offrent une expérience utilisateur exceptionnelle à votre clientèle.</p>
                     </div>
-                    <div class="service-card" data-tilt>
-                        <div class="service-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="service-title">Cloud & DevOps</h3>
-                        <p class="service-description">Migration cloud, conteneurisation et pipelines CI/CD pour une infrastructure robuste.</p>
-                        <ul class="service-features">
-                            <li>AWS & Azure</li>
-                            <li>Docker & Kubernetes</li>
-                            <li>Monitoring & Alertes</li>
-                        </ul>
-                        <a href="#" class="service-link">En savoir plus →</a>
+                    <div class="service-card">
+                        <div class="service-icon">☁️</div>
+                        <h3>Cloud & Infrastructure</h3>
+                        <p>Migration, hébergement et optimisation de vos infrastructures cloud pour une disponibilité maximale.</p>
                     </div>
-                    <div class="service-card" data-tilt>
-                        <div class="service-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
-                                <line x1="9" y1="9" x2="9.01" y2="9"></line>
-                                <line x1="15" y1="9" x2="15.01" y2="9"></line>
-                            </svg>
-                        </div>
-                        <h3 class="service-title">UX/UI Design</h3>
-                        <p class="service-description">Interfaces intuitives et esthétiques centrées sur l'expérience utilisateur.</p>
-                        <ul class="service-features">
-                            <li>Design System</li>
-                            <li>Prototypage Figma</li>
-                            <li>Tests Utilisateurs</li>
-                        </ul>
-                        <a href="#" class="service-link">En savoir plus →</a>
-                    </div>
-                    <div class="service-card" data-tilt>
-                        <div class="service-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                            </svg>
-                        </div>
-                        <h3 class="service-title">Sécurité & Cybersécurité</h3>
-                        <p class="service-description">Audit de sécurité, pentest et solutions de protection pour vos données sensibles.</p>
-                        <ul class="service-features">
-                            <li>Audit Sécurité</li>
-                            <li>Chiffrement Données</li>
-                            <li>Conformité RGPD</li>
-                        </ul>
-                        <a href="#" class="service-link">En savoir plus →</a>
-                    </div>
-                    <div class="service-card" data-tilt>
-                        <div class="service-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <line x1="18" y1="20" x2="18" y2="10"></line>
-                                <line x1="12" y1="20" x2="12" y2="4"></line>
-                                <line x1="6" y1="20" x2="6" y2="14"></line>
-                            </svg>
-                        </div>
-                        <h3 class="service-title">Data & IA</h3>
-                        <p class="service-description">Analyse de données, machine learning et solutions d'intelligence artificielle.</p>
-                        <ul class="service-features">
-                            <li>Machine Learning</li>
-                            <li>Tableaux de Bord</li>
-                            <li>Prédiction & Insights</li>
-                        </ul>
-                        <a href="#" class="service-link">En savoir plus →</a>
+                    <div class="service-card">
+                        <div class="service-icon">🔒</div>
+                        <h3>Cybersécurité</h3>
+                        <p>Protection avancée de vos données et systèmes contre les menaces numériques contemporaines.</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Section À Propos -->
-        <section id="a-propos" class="about">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-content">
-                        <span class="section-tag">À Propos de Nous</span>
-                        <h2 class="section-title">Votre partenaire technologique de confiance</h2>
-                        <p class="about-text">Fondée en 2012, NexaTech est une entreprise de conseil et de développement numérique qui accompagne les PME et grands comptes dans leur transformation digitale.</p>
-                        <p class="about-text">Notre équipe de 50+ experts passionnés met son savoir-faire au service de vos projets les plus ambitieux, avec une approche agile et une obsession de la qualité.</p>
-                        <div class="about-features">
-                            <div class="feature">
-                                <div class="feature-icon">✓</div>
-                                <div class="feature-text">
-                                    <h4>Expertise Certifiée</h4>
-                                    <p>Partenaires officiels AWS, Google Cloud et Microsoft</p>
-                                </div>
-                            </div>
-                            <div class="feature">
-                                <div class="feature-icon">✓</div>
-                                <div class="feature-text">
-                                    <h4>Approche Agile</h4>
-                                    <p>Scrum et Kanban pour une livraison continue</p>
-                                </div>
-                            </div>
-                            <div class="feature">
-                                <div class="feature-icon">✓</div>
-                                <div class="feature-text">
-                                    <h4>Support 24/7</h4>
-                                    <p>Assistance technique disponible à tout moment</p>
-                                </div>
-                            </div>
+        <section id="apropos" class="about">
+            <div class="container about-content">
+                <div class="about-text">
+                    <h2>À Propos de NovaTech</h2>
+                    <p>Fondée en 2015, NovaTech est une entreprise de conseil et de développement logiciel qui accompagne les PME et grands comptes dans leur transformation digitale.</p>
+                    <p>Notre équipe de passionnés met son expertise au service de votre réussite, avec une approche humaine et des résultats mesurables.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Projets livrés</span>
                         </div>
-                        <button class="btn btn-primary btn-lg">Notre histoire</button>
-                    </div>
-                    <div class="about-visual">
-                        <div class="visual-main">
-                            <div class="visual-overlay">
-                                <div class="overlay-content">
-                                    <h3>12 ans d'innovation</h3>
-                                    <p>Plus de 500 projets livrés avec succès</p>
-                                </div>
-                            </div>
+                        <div class="stat-item">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Clients satisfaits</span>
                         </div>
-                        <div class="visual-stats">
-                            <div class="stat-box">
-                                <span class="stat-value">50+</span>
-                                <span class="stat-label">Experts</span>
-                            </div>
-                            <div class="stat-box">
-                                <span class="stat-value">500+</span>
-                                <span class="stat-label">Projets</span>
-                            </div>
-                            <div class="stat-box">
-                                <span class="stat-value">15</span>
-                                <span class="stat-label">Pays</span>
-                            </div>
+                        <div class="stat-item">
+                            <span class="stat-number">25</span>
+                            <span class="stat-label">Experts</span>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Section Équipe -->
-        <section id="equipe" class="team">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">Notre Équipe</span>
-                    <h2 class="section-title">Des experts à votre service</h2>
-                    <p class="section-description">Une équipe passionnée et expérimentée qui met tout son savoir-faire au service de vos projets.</p>
-                </div>
-                <div class="team-grid">
-                    <div class="team-card" data-tilt>
-                        <div class="team-photo">
-                            <div class="photo-placeholder">
-                                <span class="avatar">JD</span>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3 class="team-name">Jean Dupont</h3>
-                            <span class="team-role">CEO & Fondateur</span>
-                            <p class="team-bio">15 ans d'expérience dans le management de projets IT et la stratégie digitale.</p>
-                            <div class="team-social">
-                                <a href="#" class="social-link">LinkedIn</a>
-                                <a href="#" class="social-link">Twitter</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="team-card" data-tilt>
-                        <div class="team-photo">
-                            <div class="photo-placeholder">
-                                <span class="avatar">ML</span>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3 class="team-name">Marie Laurent</h3>
-                            <span class="team-role">CTO</span>
-                            <p class="team-bio">Architecte logicielle spécialisée dans les systèmes distribués et le cloud.</p>
-                            <div class="team-social">
-                                <a href="#" class="social-link">LinkedIn</a>
-                                <a href="#" class="social-link">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="team-card" data-tilt>
-                        <div class="team-photo">
-                            <div class="photo-placeholder">
-                                <span class="avatar">TB</span>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3 class="team-name">Thomas Bernard</h3>
-                            <span class="team-role">Head of Design</span>
-                            <p class="team-bio">Directeur artistique avec une passion pour les interfaces intuitives et élégantes.</p>
-                            <div class="team-social">
-                                <a href="#" class="social-link">LinkedIn</a>
-                                <a href="#" class="social-link">Dribbble</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="team-card" data-tilt>
-                        <div class="team-photo">
-                            <div class="photo-placeholder">
-                                <span class="avatar">SC</span>
-                            </div>
-                        </div>
-                        <div class="team-info">
-                            <h3 class="team-name">Sophie Chen</h3>
-                            <span class="team-role">Lead Developer</span>
-                            <p class="team-bio">Développeuse fullstack experte en React, Node.js et architectures microservices.</p>
-                            <div class="team-social">
-                                <a href="#" class="social-link">LinkedIn</a>
-                                <a href="#" class="social-link">GitHub</a>
-                            </div>
-                        </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>👥</span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Section Témoignages -->
-        <section id="temoignages" class="testimonials">
+        <section class="testimonials">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Témoignages</span>
-                    <h2 class="section-title">Ce que disent nos clients</h2>
-                    <p class="section-description">La satisfaction de nos clients est notre plus grande fierté.</p>
+                    <h2>Ce que disent nos clients</h2>
+                    <p>La satisfaction de nos clients est notre meilleure référence</p>
                 </div>
-                <div class="testimonial-slider">
-                    <div class="testimonial-track">
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
-                            <p class="testimonial-text">"NexaTech a transformé notre présence en ligne. Leur équipe est réactive, professionnelle et a livré un site e-commerce qui a doublé nos ventes en 6 mois."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">
-                                    <span>CL</span>
-                                </div>
-                                <div class="author-info">
-                                    <h4 class="author-name">Claire Lefevre</h4>
-                                    <span class="author-company">Directrice Marketing, ModeLux</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
-                            <p class="testimonial-text">"La migration vers le cloud réalisée par NexaTech a réduit nos coûts d'infrastructure de 40% tout en améliorant la performance de nos applications."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">
-                                    <span>PM</span>
-                                </div>
-                                <div class="author-info">
-                                    <h4 class="author-name">Pierre Martin</h4>
-                                    <span class="author-company">CTO, FinTech Solutions</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
-                            <p class="testimonial-text">"Une collaboration exceptionnelle du début à la fin. L'application mobile développée par l'équipe a reçu d'excellentes notes sur les stores."</p>
-                            <div class="testimonial-author">
-                                <div class="author-avatar">
-                                    <span>AB</span>
-                                </div>
-                                <div class="author-info">
-                                    <h4 class="author-name">Amélie Bernard</h4>
-                                    <span class="author-company">Fondatrice, HealthApp</span>
-                                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"NovaTech a transformé notre présence en ligne. Leur équipe est réactive, compétente et toujours disponible pour répondre à nos besoins."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JD</div>
+                            <div class="author-info">
+                                <h4>Julien Dupont</h4>
+                                <span>CEO, E-commerce Pro</span>
                             </div>
                         </div>
                     </div>
-                    <div class="slider-controls">
-                        <button class="slider-btn prev-btn">←</button>
-                        <div class="slider-dots">
-                            <span class="dot active"></span>
-                            <span class="dot"></span>
-                            <span class="dot"></span>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Un accompagnement de qualité du début à la fin. L'application mobile développée par NovaTech a été un succès immédiat auprès de nos utilisateurs."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MC</div>
+                            <div class="author-info">
+                                <h4>Marie Chen</h4>
+                                <span>Directrice Marketing, TechSolutions</span>
+                            </div>
                         </div>
-                        <button class="slider-btn next-btn">→</button>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"La migration vers le cloud a été réalisée sans aucune interruption de service. Un professionnalisme exemplaire."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">PL</div>
+                            <div class="author-info">
+                                <h4>Pierre Laurent</h4>
+                                <span>CTO, FinancePlus</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -401,100 +152,67 @@
 
         <!-- Section Contact -->
         <section id="contact" class="contact">
-            <div class="container">
-                <div class="contact-grid">
+            <div class="container contact-content">
+                <div class="section-header">
+                    <h2>Contactez-nous</h2>
+                    <p>Discutons de votre prochain projet</p>
+                </div>
+                <div class="contact-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sujet">Sujet</label>
+                            <select id="sujet" name="sujet" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="dev-web">Développement Web</option>
+                                <option value="app-mobile">Application Mobile</option>
+                                <option value="cloud">Cloud & Infrastructure</option>
+                                <option value="securite">Cybersécurité</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
                     <div class="contact-info">
-                        <span class="section-tag">Contact</span>
-                        <h2 class="section-title">Parlons de votre projet</h2>
-                        <p class="contact-text">Notre équipe est disponible pour répondre à toutes vos questions et discuter de vos besoins.</p>
-                        <div class="contact-details">
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                                        <circle cx="12" cy="10" r="3"></circle>
-                                    </svg>
-                                </div>
-                                <div class="contact-text-group">
-                                    <h4>Adresse</h4>
-                                    <p>123 Avenue de la Tech, 75001 Paris, France</p>
-                                </div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                                    </svg>
-                                </div>
-                                <div class="contact-text-group">
-                                    <h4>Téléphone</h4>
-                                    <p>+33 1 23 45 67 89</p>
-                                </div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                        <polyline points="22,6 12,13 2,6"></polyline>
-                                    </svg>
-                                </div>
-                                <div class="contact-text-group">
-                                    <h4>Email</h4>
-                                    <p>contact@nextech.com</p>
-                                </div>
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-text">
+                                <h4>Adresse</h4>
+                                <p>123 Avenue de l'Innovation<br>75008 Paris, France</p>
                             </div>
                         </div>
-                        <div class="contact-social">
-                            <h4>Suivez-nous</h4>
-                            <div class="social-links">
-                                <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
-                                <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
-                                <a href="#" class="social-icon" aria-label="Facebook">f</a>
-                                <a href="#" class="social-icon" aria-label="Instagram">📷</a>
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div class="info-text">
+                                <h4>Téléphone</h4>
+                                <p>+33 1 23 45 67 89</p>
                             </div>
                         </div>
-                    </div>
-                    <div class="contact-form-container">
-                        <form class="contact-form" id="contactForm">
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="name">Nom complet *</label>
-                                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="email">Email *</label>
-                                    <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-                                </div>
+                        <div class="info-item">
+                            <div class="info-icon">✉️</div>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>contact@novatech.fr</p>
                             </div>
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="phone">Téléphone</label>
-                                    <input type="tel" id="phone" name="phone" placeholder="+33 6 12 34 56 78">
-                                </div>
-                                <div class="form-group">
-                                    <label for="company">Société</label>
-                                    <input type="text" id="company" name="company" placeholder="Nom de votre société">
-                                </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">🕒</div>
+                            <div class="info-text">
+                                <h4>Horaires</h4>
+                                <p>Lun - Ven: 9h - 18h</p>
                             </div>
-                            <div class="form-group">
-                                <label for="service">Service souhaité *</label>
-                                <select id="service" name="service" required>
-                                    <option value="">Sélectionnez un service</option>
-                                    <option value="web">Développement Web</option>
-                                    <option value="mobile">Application Mobile</option>
-                                    <option value="cloud">Cloud & DevOps</option>
-                                    <option value="design">UX/UI Design</option>
-                                    <option value="security">Cybersécurité</option>
-                                    <option value="data">Data & IA</option>
-                                    <option value="other">Autre</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="message">Message *</label>
-                                <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary btn-lg btn-full">Envoyer le message</button>
-                        </form>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -502,75 +220,44 @@
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col footer-brand">
-                    <div class="footer-logo">
-                        <span class="logo-icon">⚡</span>
-                        <span class="logo-text">NexaTech</span>
-                    </div>
-                    <p class="footer-description">Votre partenaire de confiance pour la transformation digitale de votre entreprise.</p>
-                    <div class="footer-social">
-                        <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
-                        <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
-                        <a href="#" class="social-icon" aria-label="Facebook">f</a>
-                        <a href="#" class="social-icon" aria-label="Instagram">📷</a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-title">Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">Développement Web</a></li>
-                        <li><a href="#">Applications Mobile</a></li>
-                        <li><a href="#">Cloud & DevOps</a></li>
-                        <li><a href="#">UX/UI Design</a></li>
-                        <li><a href="#">Cybersécurité</a></li>
-                        <li><a href="#">Data & IA</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-title">Entreprise</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">À propos</a></li>
-                        <li><a href="#">Notre équipe</a></li>
-                        <li><a href="#">Carrières</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Presse</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-title">Ressources</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Support</a></li>
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Partenaires</a></li>
-                        <li><a href="#">Mentions légales</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col footer-newsletter">
-                    <h4 class="footer-title">Newsletter</h4>
-                    <p class="newsletter-text">Recevez nos dernières actualités et conseils.</p>
-                    <form class="newsletter-form" id="newsletterForm">
-                        <input type="email" class="newsletter-input" placeholder="Votre email" required>
-                        <button type="submit" class="btn btn-primary">S'abonner</button>
-                    </form>
-                </div>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>NovaTech</h3>
+                <p>Votre partenaire de confiance pour la transformation digitale.</p>
             </div>
-            <div class="footer-bottom">
-                <div class="footer-bottom-left">
-                    <p>&copy; 2024 NexaTech. Tous droits réservés.</p>
-                    <p class="footer-legal">
-                        <a href="#">Politique de confidentialité</a> |
-                        <a href="#">CGU</a> |
-                        <a href="#">Cookies</a>
-                    </p>
-                </div>
-                <div class="footer-bottom-right">
-                    <span>Fait avec ❤️ à Paris</span>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Développement Web</a></li>
+                    <li><a href="#">Applications Mobiles</a></li>
+                    <li><a href="#">Cloud & Infrastructure</a></li>
+                    <li><a href="#">Cybersécurité</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Facebook">f</a>
                 </div>
             </div>
         </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 NovaTech. Tous droits réservés.</p>
+            </div>
+        </div>
     </footer>
+
 </body>
 </html>
