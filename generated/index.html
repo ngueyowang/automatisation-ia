@@ -1,502 +1,759 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechVision - Solutions Numériques Innovantes</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA — Studio de design & tecnologia</title>
+  <meta name="description" content="NOVA est un studio indépendant qui conçoit des expériences web, des systèmes de marque et des produits numériques durables.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="logo">
-                    <span class="logo-icon">◆</span>
-                    <span class="logo-text">TechVision</span>
-                </div>
-                <ul class="nav-menu" id="nav-menu">
-                    <li class="nav-item"><a href="#accueil" class="nav-link active">Accueil</a></li>
-                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
-                    <li class="nav-item"><a href="#apropos" class="nav-link">À propos</a></li>
-                    <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                    <li class="nav-item"><a href="#contact" class="btn-nav">Demander un devis</a></li>
-                </ul>
-                <div class="hamburger" id="hamburger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </div>
-        </nav>
-    </header>
 
-    <main>
-        <section id="accueil" class="hero">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span class="badge-dot"></span>
-                    <span>Nouvelles technologies 2024</span>
-                </div>
-                <h1 class="hero-title">
-                    Transformez votre entreprise avec des <span class="highlight">solutions numériques</span> sur mesure
-                </h1>
-                <p class="hero-subtitle">
-                    TechVision accompagne les entreprises dans leur transformation digitale avec des solutions innovantes, performantes et adaptées à leurs besoins spécifiques.
-                </p>
-                <div class="hero-actions">
-                    <a href="#services" class="btn btn-primary">Découvrir nos services</a>
-                    <a href="#contact" class="btn btn-secondary">Parler à un expert</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-number">250+</span>
-                        <span class="stat-label">Projets réalisés</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">98%</span>
-                        <span class="stat-label">Clients satisfaits</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">15</span>
-                        <span class="stat-label">Années d'expérience</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="visual-card card-1">
-                    <div class="card-icon">📊</div>
-                    <h3>Analytique</h3>
-                    <p>Données en temps réel</p>
-                </div>
-                <div class="visual-card card-2">
-                    <div class="card-icon">🔒</div>
-                    <h3>Sécurité</h3>
-                    <p>Protection avancée</p>
-                </div>
-                <div class="visual-card card-3">
-                    <div class="card-icon">🚀</div>
-                    <h3>Performance</h3>
-                    <p>Optimisation totale</p>
-                </div>
-                <div class="visual-card card-4">
-                    <div class="card-icon">☁️</div>
-                    <h3>Cloud</h3>
-                    <p>Infrastructure scalable</p>
-                </div>
-            </div>
-        </section>
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
 
-        <section id="services" class="services">
-            <div class="section-header">
-                <span class="section-tag">Nos Expertises</span>
-                <h2 class="section-title">Des services complets pour votre transformation digitale</h2>
-                <p class="section-subtitle">Nous offrons une gamme complète de services pour répondre à tous vos besoins technologiques.</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">💻</div>
-                    <h3 class="service-title">Développement Web</h3>
-                    <p class="service-description">Création de sites web et applications web modernes, performantes et responsive avec les dernières technologies.</p>
-                    <ul class="service-features">
-                        <li>Applications React & Vue.js</li>
-                        <li>APIs RESTful & GraphQL</li>
-                        <li>Optimisation SEO</li>
-                        <li>Hébergement cloud</li>
-                    </ul>
-                    <a href="#contact" class="service-link">En savoir plus →</a>
-                </div>
-                <div class="service-card featured">
-                    <div class="service-badge">Populaire</div>
-                    <div class="service-icon">📱</div>
-                    <h3 class="service-title">Applications Mobiles</h3>
-                    <p class="service-description">Développement d'applications mobiles natives et cross-platform pour iOS et Android.</p>
-                    <ul class="service-features">
-                        <li>React Native & Flutter</li>
-                        <li>Store publishing</li>
-                        <li>Intégration de paiement</li>
-                        <li>Push notifications</li>
-                    </ul>
-                    <a href="#contact" class="service-link">En savoir plus →</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🎨</div>
-                    <h3 class="service-title">Design UX/UI</h3>
-                    <p class="service-description">Conception d'interfaces intuitives et attractives qui améliorent l'expérience utilisateur.</p>
-                    <ul class="service-features">
-                        <li>Recherche utilisateur</li>
-                        <li>Prototypage interactif</li>
-                        <li>Design systems</li>
-                        <li>Accessibilité</li>
-                    </ul>
-                    <a href="#contact" class="service-link">En savoir plus →</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🔐</div>
-                    <h3 class="service-title">Cybersécurité</h3>
-                    <p class="service-description">Protection de vos actifs numériques avec des solutions de sécurité avancées.</p>
-                    <ul class="service-features">
-                        <li>Audit de sécurité</li>
-                        <li>Chiffrement des données</li>
-                        <li>Authentification multi-facteurs</li>
-                        <li>Monitoring 24/7</li>
-                    </ul>
-                    <a href="#contact" class="service-link">En savoir plus →</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">☁️</div>
-                    <h3 class="service-title">Cloud & DevOps</h3>
-                    <p class="service-description">Migration et gestion d'infrastructures cloud avec des pipelines CI/CD automatisés.</p>
-                    <ul class="service-features">
-                        <li>AWS, Azure, GCP</li>
-                        <li>Kubernetes & Docker</li>
-                        <li>Automatisation</li>
-                        <li>Scalabilité</li>
-                    </ul>
-                    <a href="#contact" class="service-link">En savoir plus →</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🤖</div>
-                    <h3 class="service-title">Intelligence Artificielle</h3>
-                    <p class="service-description">Intégration de solutions IA pour automatiser et optimiser vos processus métier.</p>
-                    <ul class="service-features">
-                        <li>Machine Learning</li>
-                        <li>Chatbots intelligents</li>
-                        <li>Analyse prédictive</li>
-                        <li>NLP & Vision</li>
-                    </ul>
-                    <a href="#contact" class="service-link">En savoir plus →</a>
-                </div>
-            </div>
-        </section>
+  <!-- Nav -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">NOVA</span>
+        <span class="brand__dot">.</span>
+      </a>
 
-        <section id="apropos" class="about">
-            <div class="about-container">
-                <div class="about-content">
-                    <span class="section-tag">À Propos</span>
-                    <h2 class="section-title">Votre partenaire de confiance dans la transformation digitale</h2>
-                    <p class="about-text">
-                        Fondée en 2009, TechVision est une entreprise de conseil et de développement informatique qui accompagne les PME et grands comptes dans leur digitalisation. Notre équipe de 50 experts passionnés met son expertise au service de votre succès.
-                    </p>
-                    <div class="about-features">
-                        <div class="feature-item">
-                            <div class="feature-icon">✓</div>
-                            <div>
-                                <h4>Expertise certifiée</h4>
-                                <p>Équipe certifiée AWS, Microsoft et Google Cloud</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">✓</div>
-                            <div>
-                                <h4>Suivi personnalisé</h4>
-                                <p>Un interlocuteur dédié pour chaque projet</p>
-                            </div>
-                        </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">✓</div>
-                            <div>
-                                <h4>Support 24/7</h4>
-                                <p>Assistance technique disponible à tout moment</p>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="#contact" class="btn btn-primary">Nous contacter</a>
-                </div>
-                <div class="about-visual">
-                    <div class="about-image-container">
-                        <div class="image-placeholder">
-                            <span>👥</span>
-                            <p>Notre équipe</p>
-                        </div>
-                        <div class="experience-badge">
-                            <span class="exp-number">15+</span>
-                            <span class="exp-label">Années d'expérience</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#services">Services</a>
+        <a href="#work">Projets</a>
+        <a href="#process">Méthode</a>
+        <a href="#team">Studio</a>
+        <a href="#journal">Journal</a>
+      </nav>
 
-        <section id="portfolio" class="portfolio">
-            <div class="section-header">
-                <span class="section-tag">Réalisations</span>
-                <h2 class="section-title">Des projets qui parlent d'eux-mêmes</h2>
-                <p class="section-subtitle">Découvrez quelques-uns de nos projets récents et leurs résultats concrets.</p>
-            </div>
-            <div class="portfolio-filters">
-                <button class="filter-btn active" data-filter="all">Tous</button>
-                <button class="filter-btn" data-filter="web">Web</button>
-                <button class="filter-btn" data-filter="mobile">Mobile</button>
-                <button class="filter-btn" data-filter="cloud">Cloud</button>
-                <button class="filter-btn" data-filter="ia">IA</button>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item" data-category="web">
-                    <div class="portfolio-image">
-                        <span class="portfolio-icon">🛒</span>
-                        <div class="portfolio-overlay">
-                            <h3>E-commerce Fashion</h3>
-                            <p>Site e-commerce complet</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <span class="portfolio-tag">Web</span>
-                        <h4>Boutique en ligne</h4>
-                        <p>Augmentation de 45% des ventes en ligne</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="mobile">
-                    <div class="portfolio-image">
-                        <span class="portfolio-icon">🏥</span>
-                        <div class="portfolio-overlay">
-                            <h3>App Téléconsultation</h3>
-                            <p>Application médicale</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <span class="portfolio-tag">Mobile</span>
-                        <h4>Téléconsultation</h4>
-                        <p>50 000+ utilisateurs actifs</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="cloud">
-                    <div class="portfolio-image">
-                        <span class="portfolio-icon">📦</span>
-                        <div class="portfolio-overlay">
-                            <h3>Plateforme Logistique</h3>
-                            <p>Infrastructure cloud</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <span class="portfolio-tag">Cloud</span>
-                        <h4>Gestion logistique</h4>
-                        <p>Réduction de 60% des coûts IT</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="ia">
-                    <div class="portfolio-image">
-                        <span class="portfolio-icon">📊</span>
-                        <div class="portfolio-overlay">
-                            <h3>Chatbot IA</h3>
-                            <p>Assistant intelligent</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <span class="portfolio-tag">IA</span>
-                        <h4>Service client automatisé</h4>
-                        <p>Réduction de 80% des temps d'attente</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="web">
-                    <div class="portfolio-image">
-                        <span class="portfolio-icon">🎓</span>
-                        <div class="portfolio-overlay">
-                            <h3>Plateforme e-Learning</h3>
-                            <p>Formation en ligne</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <span class="portfolio-tag">Web</span>
-                        <h4>E-learning B2B</h4>
-                        <p>1 000+ entreprises clientes</p>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="mobile">
-                    <div class="portfolio-image">
-                        <span class="portfolio-icon">🚗</span>
-                        <div class="portfolio-overlay">
-                            <h3>App VTC</h3>
-                            <p>Application de transport</p>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <span class="portfolio-tag">Mobile</span>
-                        <h4>Transport urbain</h4>
-                        <p>Disponible dans 10 villes</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <div class="nav__meta">
+        <span class="nav__clock" id="clock">—:—:—</span>
+        <a href="#contact" class="btn btn--ghost">
+          Discutons
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" id="burger">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-        <section class="testimonials">
-            <div class="section-header">
-                <span class="section-tag">Témoignages</span>
-                <h2 class="section-title">Ce que disent nos clients</h2>
-                <p class="section-subtitle">La satisfaction de nos clients est notre meilleure référence.</p>
-            </div>
-            <div class="testimonials-slider">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-text">"TechVision a transformé notre processus de vente avec une plateforme e-commerce sur mesure. L'équipe est réactive, compétente et le résultat dépasse nos attentes."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">JD</div>
-                        <div class="author-info">
-                            <h4>Jean Dupont</h4>
-                            <span>CEO, ModeStyle</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-text">"Le projet d'application mobile a été livré dans les délais et fonctionne parfaitement. Notre satisfaction client a augmenté de 35% grâce à cette solution."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">ML</div>
-                        <div class="author-info">
-                            <h4>Marie Laurent</h4>
-                            <span>Directrice, SantéPlus</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-text">"Migration cloud réussie avec une réduction significative des coûts. TechVision a fait preuve d'une expertise remarquable et d'un accompagnement irréprochable."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">PM</div>
-                        <div class="author-info">
-                            <h4>Pierre Martin</h4>
-                            <span>CTO, LogiTrans</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#work">Projets</a>
+    <a href="#process">Méthode</a>
+    <a href="#team">Studio</a>
+    <a href="#journal">Journal</a>
+    <a href="#contact">Contact</a>
+  </div>
 
-        <section id="contact" class="contact">
-            <div class="contact-container">
-                <div class="contact-info">
-                    <span class="section-tag">Contact</span>
-                    <h2 class="section-title">Parlons de votre projet</h2>
-                    <p class="contact-text">Prêt à démarrer votre transformation digitale ? Contactez-nous pour une consultation gratuite.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">📍</div>
-                            <div>
-                                <h4>Adresse</h4>
-                                <p>123 Avenue de l'Innovation<br>75008 Paris, France</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">📞</div>
-                            <div>
-                                <h4>Téléphone</h4>
-                                <p>+33 1 23 45 67 89</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">✉️</div>
-                            <div>
-                                <h4>Email</h4>
-                                <p>contact@techvision.fr</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">🕐</div>
-                            <div>
-                                <h4>Horaires</h4>
-                                <p>Lun - Ven : 9h - 18h</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-container">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Nom complet *</label>
-                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Téléphone</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+33 6 12 34 56 78">
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Service souhaité *</label>
-                            <select id="service" name="service" required>
-                                <option value="">Sélectionnez un service</option>
-                                <option value="web">Développement Web</option>
-                                <option value="mobile">Application Mobile</option>
-                                <option value="design">Design UX/UI</option>
-                                <option value="securite">Cybersécurité</option>
-                                <option value="cloud">Cloud & DevOps</option>
-                                <option value="ia">Intelligence Artificielle</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
+  <main>
 
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <div class="footer-logo">
-                        <span class="logo-icon">◆</span>
-                        <span class="logo-text">TechVision</span>
-                    </div>
-                    <p class="footer-description">
-                        Votre partenaire de confiance pour la transformation digitale. Nous créons des solutions innovantes qui font évoluer votre entreprise.
-                    </p>
-                    <div class="social-links">
-                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
-                        <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
-                        <a href="#" class="social-link" aria-label="Facebook">f</a>
-                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-title">Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="#services">Développement Web</a></li>
-                        <li><a href="#services">Applications Mobiles</a></li>
-                        <li><a href="#services">Design UX/UI</a></li>
-                        <li><a href="#services">Cybersécurité</a></li>
-                        <li><a href="#services">Cloud & DevOps</a></li>
-                        <li><a href="#services">Intelligence Artificielle</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-title">Entreprise</h4>
-                    <ul class="footer-links">
-                        <li><a href="#apropos">À propos</a></li>
-                        <li><a href="#">Carrières</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Presse</a></li>
-                        <li><a href="#">Partenaires</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-title">Ressources</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Support</a></li>
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Mentions légales</a></li>
-                        <li><a href="#">Politique de confidentialité</a></li>
-                    </ul>
-                </div>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__grid container">
+        <div class="hero__left">
+          <div class="hero__eyebrow">
+            <span class="pulse"></span>
+            <span>Studio indépendant — Paris &amp; Lisbonne</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line"><span class="line__inner">Des idées</span></span>
+            <span class="line"><span class="line__inner">qui <em>respirent</em>,</span></span>
+            <span class="line"><span class="line__inner">des interfaces</span></span>
+            <span class="line"><span class="line__inner">qui <em>durent</em>.</span></span>
+          </h1>
+
+          <p class="hero__lede">
+            NOVA est un studio de design et de développement qui imagine des marques,
+            des produits numériques et des expériences web — avec une obsession du détail
+            et du long terme.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary">
+              Lancer un projet
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#work" class="btn btn--ghost">Voir nos projets</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__num" data-count="128">0</span>
+              <span class="stat__label">projets livrés</span>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 TechVision. Tous droits réservés.</p>
-                <div class="footer-legal">
-                    <a href="#">CGV</a>
-                    <a href="#">Confidentialité</a>
-                    <a href="#">Cookies</a>
-                </div>
+            <div class="stat">
+              <span class="stat__num" data-count="11">0</span>
+              <span class="stat__label">années d'expérience</span>
             </div>
+            <div class="stat">
+              <span class="stat__num" data-count="24">0</span>
+              <span class="stat__label">prix &amp; distinctions</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="42">0</span>
+              <span class="stat__label">pays touchés</span>
+            </div>
+          </div>
         </div>
-    </footer>
 
-    <div class="back-to-top" id="backToTop">↑</div>
+        <div class="hero__right">
+          <figure class="hero__figure">
+            <div class="hero__frame">
+              <img src="https://picsum.photos/seed/nova-studio-workspace/900/1100" alt="Espace de travail du studio NOVA" class="kenburns">
+            </div>
+            <figcaption class="hero__caption">
+              <span class="hero__caption__kicker">Studio — Paris, 11e</span>
+              <span>Photographie interne, 2024</span>
+            </figcaption>
+            <div class="hero__badge" aria-hidden="true">
+              <span>Devis · 2025</span>
+              <span class="hero__badge__ring"></span>
+            </div>
+          </figure>
+
+          <div class="hero__ticker" aria-hidden="true">
+            <div class="hero__ticker__track">
+              <span>Branding</span><span>·</span>
+              <span>Design System</span><span>·</span>
+              <span>Web</span><span>·</span>
+              <span>Motion</span><span>·</span>
+              <span>Produit</span><span>·</span>
+              <span>Recherche</span><span>·</span>
+              <span>Branding</span><span>·</span>
+              <span>Design System</span><span>·</span>
+              <span>Web</span><span>·</span>
+              <span>Motion</span><span>·</span>
+              <span>Produit</span><span>·</span>
+              <span>Recherche</span><span>·</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero__scroll__line"></span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Nos domaines">
+      <div class="marquee__track">
+        <span>Identité de marque</span>
+        <span>—</span>
+        <span>Design d'interface</span>
+        <span>—</span>
+        <span>Développement web</span>
+        <span>—</span>
+        <span>Motion design</span>
+        <span>—</span>
+        <span>Stratégie produit</span>
+        <span>—</span>
+        <span>Design system</span>
+        <span>—</span>
+        <span>Recherche utilisateur</span>
+        <span>—</span>
+        <span>Identité de marque</span>
+        <span>—</span>
+        <span>Design d'interface</span>
+        <span>—</span>
+        <span>Développement web</span>
+        <span>—</span>
+        <span>Motion design</span>
+        <span>—</span>
+        <span>Stratégie produit</span>
+        <span>—</span>
+        <span>Design system</span>
+        <span>—</span>
+        <span>Recherche utilisateur</span>
+        <span>—</span>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="services__grid container">
+        <aside class="services__intro">
+          <span class="kicker">01 — Services</span>
+          <h2 class="section-title">
+            <span class="line"><span class="line__inner">Ce que</span></span>
+            <span class="line"><span class="line__inner">nous <em>faisons</em></span></span>
+          </h2>
+          <p class="section-lede">
+            Nous travaillons en équipes resserrées, du premier brief jusqu'au lancement.
+            Chaque engagement est accompagné de la stratégie à la mise en production.
+          </p>
+          <a href="#process" class="link-arrow">
+            Découvrir notre méthode
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </aside>
+
+        <div class="services__list">
+          <article class="service" data-service="01">
+            <header>
+              <span class="service__num">01</span>
+              <h3 class="service__title">Identité &amp; marque</h3>
+            </header>
+            <p class="service__desc">
+              Positionnement, plateforme verbale, système visuel. Nous construisons des
+              marques qui tiennent le coup dans le temps.
+            </p>
+            <div class="service__tags">
+              <span>Strategy</span><span>Naming</span><span>Logo</span><span>Voice</span><span>Guidelines</span>
+            </div>
+          </article>
+
+          <article class="service" data-service="02">
+            <header>
+              <span class="service__num">02</span>
+              <h3 class="service__title">Design d'interface</h3>
+            </header>
+            <p class="service__desc">
+              Sites web, applications, produits SaaS. Des interfaces claires,
+              accessibles, et pensées pour la performance.
+            </p>
+            <div class="service__tags">
+              <span>UX</span><span>UI</span><span>Design system</span><span>Prototypage</span><span>Accessibilité</span>
+            </div>
+          </article>
+
+          <article class="service" data-service="03">
+            <header>
+              <span class="service__num">03</span>
+              <h3 class="service__title">Développement web</h3>
+            </header>
+            <p class="service__desc">
+              Sites sur mesure, e-commerce, portails. Code propre, rapide,
+              maintenable — hébergé durablement.
+            </p>
+            <div class="service__tags">
+              <span>HTML/CSS</span><span>JavaScript</span><span>Headless CMS</span><span>Performance</span><span>SEO</span>
+            </div>
+          </article>
+
+          <article class="service" data-service="04">
+            <header>
+              <span class="service__num">04</span>
+              <h3 class="service__title">Motion &amp; 3D</h3>
+            </header>
+            <p class="service__desc">
+              Micro-interactions, animations narratives, scènes 3D.
+              Le mouvement comme langage, pas comme ornement.
+            </p>
+            <div class="service__tags">
+              <span>WebGL</span><span>After Effects</span><span>Blender</span><span>Lottie</span><span>Sound design</span>
+            </div>
+          </article>
+
+          <article class="service" data-service="05">
+            <header>
+              <span class="service__num">05</span>
+              <h3 class="service__title">Stratégie produit</h3>
+            </header>
+            <p class="service__desc">
+              Audit, recherche utilisateur, roadmap. Nous aidons les équipes
+              à prendre les bonnes décisions, au bon moment.
+            </p>
+            <div class="service__tags">
+              <span>Audit UX</span><span>Research</span><span>Roadmap</span><span>Tests</span><span>Métriques</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / GALLERY -->
+    <section class="work" id="work">
+      <div class="container">
+        <header class="work__head">
+          <span class="kicker">02 — Projets sélectionnés</span>
+          <h2 class="section-title">
+            <span class="line"><span class="line__inner">Travaux</span></span>
+            <span class="line"><span class="line__inner">récents</span></span>
+          </h2>
+        </header>
+      </div>
+
+      <div class="work__grid container">
+        <a href="#" class="work__card work__card--wide">
+          <div class="work__media">
+            <img src="https://picsum.photos/seed/nova-project-atlas-banking/1400/900" alt="Projet Atlas — application bancaire">
+          </div>
+          <div class="work__meta">
+            <span class="work__year">2025</span>
+            <h3 class="work__title">Atlas Banking</h3>
+            <p class="work__tag">Identité · Produit · Web</p>
+          </div>
+        </a>
+
+        <a href="#" class="work__card">
+          <div class="work__media">
+            <img src="https://picsum.photos/seed/nova-project-cerise-croissant/900/1100" alt="Projet Cerise — marque de boulangerie">
+          </div>
+          <div class="work__meta">
+            <span class="work__year">2024</span>
+            <h3 class="work__title">Cerise</h3>
+            <p class="work__tag">Branding · Packaging</p>
+          </div>
+        </a>
+
+        <a href="#" class="work__card">
+          <div class="work__media">
+            <img src="https://picsum.photos/seed/nova-project-lumen-energy/900/1100" alt="Projet Lumen — startup énergie">
+          </div>
+          <div class="work__meta">
+            <span class="work__year">2024</span>
+            <h3 class="work__title">Lumen</h3>
+            <p class="work__tag">Site · Motion · SEO</p>
+          </div>
+        </a>
+
+        <a href="#" class="work__card">
+          <div class="work__media">
+            <img src="https://picsum.photos/seed/nova-project-orbit-saas/900/1100" alt="Projet Orbit — plateforme SaaS">
+          </div>
+          <div class="work__meta">
+            <span class="work__year">2024</span>
+            <h3 class="work__title">Orbit</h3>
+            <p class="work__tag">Design system · Produit</p>
+          </div>
+        </a>
+
+        <a href="#" class="work__card work__card--wide work__card--reverse">
+          <div class="work__media">
+            <img src="https://picsum.photos/seed/nova-project-maison-architecture/1400/900" alt="Projet Maison — cabinet d'architecture">
+          </div>
+          <div class="work__meta">
+            <span class="work__year">2023</span>
+            <h3 class="work__title">Maison</h3>
+            <p class="work__tag">Site éditorial · 3D</p>
+          </div>
+        </a>
+
+        <a href="#" class="work__card">
+          <div class="work__media">
+            <img src="https://picsum.photos/seed/nova-project-nocturne-music/900/1100" alt="Projet Nocturne — label musical">
+          </div>
+          <div class="work__meta">
+            <span class="work__year">2023</span>
+            <h3 class="work__title">Nocturne</h3>
+            <p class="work__tag">Identité · Web · Son</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <div class="container">
+        <header class="process__head">
+          <span class="kicker">03 — Méthode</span>
+          <h2 class="section-title">
+            <span class="line"><span class="line__inner">Comment</span></span>
+            <span class="line"><span class="line__inner">nous <em>travaillons</em></span></span>
+          </h2>
+        </header>
+
+        <div class="process__grid">
+          <ol class="process__steps">
+            <li class="step is-active" data-step="01">
+              <span class="step__num">01</span>
+              <h3 class="step__title">Écouter</h3>
+              <p class="step__desc">
+                Immersion dans votre contexte, vos utilisateurs, vos contraintes.
+                Nous partons de ce qui existe, pas de ce qu'on imagine.
+              </p>
+            </li>
+            <li class="step" data-step="02">
+              <span class="step__num">02</span>
+              <h3 class="step__title">Cadrer</h3>
+              <p class="step__desc">
+                Nous définissons ensemble les objectifs, le périmètre, les
+                jalons. Un document clair, pas un livrable interminable.
+              </p>
+            </li>
+            <li class="step" data-step="03">
+              <span class="step__num">03</span>
+              <h3 class="step__title">Concevoir</h3>
+              <p class="step__desc">
+                Exploration, prototypes, itérations. Nous montrons tôt,
+                nous corrigeons vite, nous validons ensemble.
+              </p>
+            </li>
+            <li class="step" data-step="04">
+              <span class="step__num">04</span>
+              <h3 class="step__title">Construire</h3>
+              <p class="step__desc">
+                Développement, intégration, tests. Nous livrons un produit
+                prêt, documenté, et maintenable par vos équipes.
+              </p>
+            </li>
+            <li class="step" data-step="05">
+              <span class="step__num">05</span>
+              <h3 class="step__title">Accompagner</h3>
+              <p class="step__desc">
+                Lancement, mesure, itération. Nous restons à vos côtés
+                après le go-live, parce que le produit vit.
+              </p>
+            </li>
+          </ol>
+
+          <div class="process__visual">
+            <div class="process__ring" aria-hidden="true">
+              <span class="process__ring__dot" data-step="01"></span>
+              <span class="process__ring__dot" data-step="02"></span>
+              <span class="process__ring__dot" data-step="03"></span>
+              <span class="process__ring__dot" data-step="04"></span>
+              <span class="process__ring__dot" data-step="05"></span>
+            </div>
+            <div class="process__readout">
+              <span class="process__readout__num">01</span>
+              <span class="process__readout__label">Écouter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE / CLIENTS -->
+    <section class="clients">
+      <div class="container">
+        <blockquote class="quote">
+          <p class="quote__text">
+            «&nbsp;NOVA a repensé notre présence digitale de fond en comble.
+            Le résultat dépasse ce que nous imaginions — et surtout, il tient.
+            Un an après le lancement, tout est toujours aussi fluide.
+            »
+          </p>
+          <footer class="quote__foot">
+            <img src="https://picsum.photos/seed/nova-client-emma-direkt/120/120" alt="Portrait de Emma Direkt">
+            <div>
+              <span class="quote__name">Emma Direkt</span>
+              <span class="quote__role">Directrice produit — Atlas Banking</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <div class="clients__row">
+          <span class="clients__label">Ils nous font confiance</span>
+          <ul class="clients__logos" aria-label="Nos clients">
+            <li>Atlas</li>
+            <li>Cerise</li>
+            <li>Lumen</li>
+            <li>Orbit</li>
+            <li>Maison</li>
+            <li>Nocturne</li>
+            <li>Fjord</li>
+            <li>Borealis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team" id="team">
+      <div class="container">
+        <header class="team__head">
+          <span class="kicker">04 — Studio</span>
+          <h2 class="section-title">
+            <span class="line"><span class="line__inner">Le studio</span></span>
+          </h2>
+          <p class="section-lede">
+            Une équipe resserrée de douze personnes, entre Paris et Lisbonne.
+            Designers, développeurs, stratèges — pas de sous-traitance.
+          </p>
+        </header>
+
+        <div class="team__grid">
+          <article class="team__card">
+            <div class="team__photo">
+              <img src="https://picsum.photos/seed/nova-team-lea-founder/600/720" alt="Léa Morel, fondatrice">
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Léa Morel</h3>
+              <p class="team__role">Fondatrice · Direction créative</p>
+            </div>
+          </article>
+
+          <article class="team__card">
+            <div class="team__photo">
+              <img src="https://picsum.photos/seed/nova-team-marcus-tech/600/720" alt="Marcus Feld, directeur technique">
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Marcus Feld</h3>
+              <p class="team__role">Directeur technique</p>
+            </div>
+          </article>
+
+          <article class="team__card">
+            <div class="team__photo">
+              <img src="https://picsum.photos/seed/nova-team-ana-design/600/720" alt="Ana Costa, lead designer">
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Ana Costa</h3>
+              <p class="team__role">Lead designer · Produit</p>
+            </div>
+          </article>
+
+          <article class="team__card">
+            <div class="team__photo">
+              <img src="https://picsum.photos/seed/nova-team-thomas-motion/600/720" alt="Thomas Lindqvist, motion designer">
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Thomas Lindqvist</h3>
+              <p class="team__role">Motion &amp; 3D</p>
+            </div>
+          </article>
+
+          <article class="team__card">
+            <div class="team__photo">
+              <img src="https://picsum.photos/seed/nova-team-sara-strategy/600/720" alt="Sara Bender, stratège">
+            </div>
+            <div class="team__info">
+              <h3 class="team__name">Sara Bender</h3>
+              <p class="team__role">Stratégie &amp; recherche</p>
+            </div>
+          </article>
+
+          <article class="team__card team__card--more">
+            <div class="team__more">
+              <span class="team__more__num">+7</span>
+              <p>designers, développeurs<br>et stratèges</p>
+              <a href="#contact" class="link-arrow">
+                Nous rejoindre
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="journal" id="journal">
+      <div class="container journal__head">
+        <span class="kicker">05 — Journal</span>
+        <h2 class="section-title">
+          <span class="line"><span class="line__inner">Notes &amp; réflexions</span></span>
+        </h2>
+      </div>
+
+      <div class="journal__grid container">
+        <a href="#" class="post post--featured">
+          <div class="post__media">
+            <img src="https://picsum.photos/seed/nova-journal-typographie/1200/800" alt="Article sur la typographie">
+          </div>
+          <div class="post__body">
+            <span class="post__meta">Essai · 8 min</span>
+            <h3 class="post__title">La typographie comme interface — et non comme ornement</h3>
+            <p class="post__excerpt">
+              Pourquoi les grandes marques numériques de la décennie partagent un point
+              commun : un choix typographique assumé, servi avec précision.
+            </p>
+            <span class="post__date">12 mars 2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="post">
+          <span class="post__meta">Retour d'expérience · 5 min</span>
+          <h3 class="post__title">Réinventer Atlas : 90 jours de refonte produit</h3>
+          <div class="post__foot">
+            <img src="https://picsum.photos/seed/nova-journal-atlas/120/120" alt="">
+            <span class="post__date">28 fév. 2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="post">
+          <span class="post__meta">Guide · 12 min</span>
+          <h3 class="post__title">Construire un design system qui vit</h3>
+          <div class="post__foot">
+            <img src="https://picsum.photos/seed/nova-journal-system/120/120" alt="">
+            <span class="post__date">09 fév. 2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="post">
+          <span class="post__meta">Interview · 6 min</span>
+          <h3 class="post__title">Parler avec des utilisateurs, vraiment</h3>
+          <div class="post__foot">
+            <img src="https://picsum.photos/seed/nova-journal-research/120/120" alt="">
+            <span class="post__date">18 jan. 2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="post">
+          <span class="post__meta">Opinion · 4 min</span>
+          <h3 class="post__title">Pourquoi nous avons arrêté de faire des slides</h3>
+          <div class="post__foot">
+            <img src="https://picsum.photos/seed/nova-journal-slides/120/120" alt="">
+            <span class="post__date">02 jan. 2025</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <span class="kicker">06 — Contact</span>
+          <h2 class="section-title section-title--light">
+            <span class="line"><span class="line__inner">Parlons</span></span>
+            <span class="line"><span class="line__inner">de <em>votre projet</em></span></span>
+          </h2>
+          <p class="contact__lede">
+            Un brief à nous confier, une question, une idée à explorer ?
+            Écrivez-nous — nous répondons sous 48h ouvrées.
+          </p>
+
+          <ul class="contact__info">
+            <li>
+              <span class="contact__info__k">Email</span>
+              <a href="mailto:hello@nova.studio">hello@nova.studio</a>
+            </li>
+            <li>
+              <span class="contact__info__k">Téléphone</span>
+              <a href="tel:+33142000000">+33 1 42 00 00 00</a>
+            </li>
+            <li>
+              <span class="contact__info__k">Paris</span>
+              <span>14 rue de l'Équerre, 75011 Paris</span>
+            </li>
+            <li>
+              <span class="contact__info__k">Lisbonne</span>
+              <span>Rua da Prata 88, 1100-427 Lisboa</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Nom complet</span>
+              <input type="text" name="name" required placeholder="Camille Laurent">
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input type="email" name="email" required placeholder="camille@entreprise.com">
+            </label>
+          </div>
+
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Entreprise</span>
+              <input type="text" name="company" placeholder="Nom de l'entreprise">
+            </label>
+            <label class="field">
+              <span class="field__label">Budget indicatif</span>
+              <select name="budget">
+                <option value="">Sélectionner…</option>
+                <option>Moins de 10 k€</option>
+                <option>10 – 30 k€</option>
+                <option>30 – 80 k€</option>
+                <option>Plus de 80 k€</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field__label">Votre projet</span>
+            <textarea name="message" rows="5" required placeholder="Décrivez votre projet, vos objectifs, vos contraintes…"></textarea>
+          </label>
+
+          <label class="form__check">
+            <input type="checkbox" name="terms" required>
+            <span>J'accepte d'être recontacté·e pour ce projet.</span>
+          </label>
+
+          <button type="submit" class="btn btn--primary btn--submit">
+            Envoyer le message
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <span class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">NOVA</span>
+          <span class="brand__dot">.</span>
+        </span>
+        <p class="footer__tag">Studio de design &amp; développement.<br>Paris — Lisbonne</p>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4 class="footer__h">Studio</h4>
+          <a href="#services">Services</a>
+          <a href="#work">Projets</a>
+          <a href="#process">Méthode</a>
+          <a href="#team">Équipe</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__h">Ressources</h4>
+          <a href="#journal">Journal</a>
+          <a href="#">Manifeste</a>
+          <a href="#">Recrutement</a>
+          <a href="#">Presse</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__h">Suivre</h4>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Dribbble</a>
+          <a href="#">GitHub</a>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__h">Newsletter</h4>
+          <p class="footer__news-p">Une lettre par mois, sans bruit.</p>
+          <form class="footer__news" aria-label="S'inscrire à la newsletter">
+            <input type="email" placeholder="votre@email.com" required>
+            <button type="submit" aria-label="S'inscrire">→</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <span>© 2025 NOVA Studio — Tous droits réservés</span>
+      <span class="footer__mid">
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité</a>
+        <a href="#">Cookies</a>
+      </span>
+      <span>
+        <a href="#top">Retour en haut ↑</a>
+      </span>
+    </div>
+  </footer>
+
 </body>
 </html>
