@@ -3,256 +3,277 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NovaTech - Solutions Numériques</title>
+    <title>Horizon Digital - Solutions Web Innovantes</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Header / Navigation -->
     <header class="header">
-        <nav class="navbar container">
-            <a href="#" class="logo">Nova<span>Tech</span></a>
-            <ul class="nav-menu">
-                <li><a href="#accueil" class="nav-link">Accueil</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#apropos" class="nav-link">À Propos</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <button class="hamburger" id="menu-btn">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon">H</span>
+                <span class="logo-text">Horizon Digital</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#apropos" class="nav-link">À propos</a></li>
+                    <li><a href="#projets" class="nav-link">Projets</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menu">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
-        </nav>
+        </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="accueil" class="hero">
-        <div class="hero-content container">
-            <div class="hero-text">
-                <h1>Innovez avec <span class="highlight">NovaTech</span></h1>
-                <p>Nous transformons vos idées en solutions numériques performantes et innovantes. Rejoignez l'avenir de la technologie avec notre expertise.</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Demander un devis</a>
-                    <a href="#services" class="btn btn-secondary">Voir nos services</a>
+    <main>
+        <section id="accueil" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Transformez votre présence digitale</h1>
+                    <p class="hero-subtitle">Nous créons des expériences web modernes, performantes et adaptées à votre entreprise.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Demander un devis</a>
+                        <a href="#services" class="btn btn-secondary">Nos services</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-visual">
+                        <div class="hero-card card-1">
+                            <div class="card-icon">🚀</div>
+                            <p>Performance</p>
+                        </div>
+                        <div class="hero-card card-2">
+                            <div class="card-icon">📱</div>
+                            <p>Responsive</p>
+                        </div>
+                        <div class="hero-card card-3">
+                            <div class="card-icon">🔒</div>
+                            <p>Sécurité</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Nos Services</h2>
-                <p>Des solutions complètes pour votre transformation digitale</p>
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nos Services</h2>
+                    <p class="section-subtitle">Des solutions complètes pour votre transformation digitale</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Développement Web</h3>
+                        <p>Création de sites web sur mesure, applications web et plateformes e-commerce performantes.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>Design UI/UX</h3>
+                        <p>Interfaces intuitives et esthétiques centrées sur l'expérience utilisateur.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📈</div>
+                        <h3>SEO & Marketing</h3>
+                        <p>Optimisation du référencement et stratégies marketing digitales pour booster votre visibilité.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">☁️</div>
+                        <h3>Hébergement & Cloud</h3>
+                        <p>Solutions d'hébergement fiables et infrastructure cloud scalable pour votre entreprise.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🛡️</div>
+                        <h3>Sécurité Cybersécurité</h3>
+                        <p>Protection de vos données et de vos infrastructures contre les menaces numériques.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🔧</div>
+                        <h3>Maintenance & Support</h3>
+                        <p>Accompagnement continu, mises à jour et support technique dédié 24/7.</p>
+                    </div>
+                </div>
             </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">💻</div>
-                    <h3>Développement Web</h3>
-                    <p>Création de sites web modernes, rapides et responsives adaptés à tous les supports.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">📱</div>
-                    <h3>Applications Mobiles</h3>
-                    <p>Développement d'applications iOS et Android sur mesure pour vos utilisateurs.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">☁️</div>
-                    <h3>Cloud & Infrastructures</h3>
-                    <p>Infrastructure cloud scalable et sécurisée pour héberger vos applications.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🎨</div>
-                    <h3>Design UI/UX</h3>
-                    <p>Expériences utilisateur intuitives et interfaces esthétiques qui captivent.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🔒</div>
-                    <h3>Sécurité Cyber</h3>
-                    <p>Protection de vos données et systèmes contre les menaces numériques.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">📊</div>
-                    <h3>Analytics & Data</h3>
-                    <p>Analyse de données pour optimiser vos décisions stratégiques.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="apropos" class="about section-padding">
-        <div class="container about-container">
-            <div class="about-text">
-                <h2>À Propos de Nous</h2>
-                <p>NovaTech est une agence de technologie fondée en 2015, spécialisée dans le développement de solutions numériques innovantes. Notre équipe d'experts passionnés s'engage à fournir des services de haute qualité à nos clients.</p>
-                <p>Nous croyons que la technologie peut transformer les entreprises et améliorer la vie des gens. Notre mission est d'accompagner nos clients dans leur transformation digitale avec des solutions sur mesure.</p>
-                <div class="stats">
-                    <div class="stat">
-                        <h3>150+</h3>
-                        <p>Projets Réalisés</p>
+        <section id="apropos" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">À propos de nous</h2>
+                        <p>Fondée en 2015, Horizon Digital est une agence spécialisée dans la création de solutions digitales innovantes. Notre équipe de passionnés combine expertise technique et créativité pour offrir des expériences web exceptionnelles.</p>
+                        <p>Nous croyons que chaque entreprise mérite une présence en ligne qui reflète ses valeurs et propulse sa croissance. C'est pourquoi nous mettons l'accent sur la qualité, la performance et l'accompagnement personnalisé.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-number">250+</span>
+                                <span class="stat-label">Projets réalisés</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label">Clients satisfaits</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Années d'expérience</span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="stat">
-                        <h3>98%</h3>
-                        <p>Client Satisfaction</p>
-                    </div>
-                    <div class="stat">
-                        <h3>50+</h3>
-                        <p>Experts</p>
+                    <div class="about-image">
+                        <div class="image-frame">
+                            <div class="frame-content">
+                                <div class="frame-icon">🏆</div>
+                                <p>Excellence reconnue</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="about-image">
-                <div class="image-placeholder">
-                    <span>Équipe NovaTech</span>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Témoignages</h2>
-                <p>Ce que disent nos clients</p>
-            </div>
-            <div class="testimonial-grid">
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"NovaTech a transformé notre présence en ligne. Leur équipe est professionnelle et réactive. Je recommande vivement !"</p>
-                    <div class="client">
-                        <div class="client-avatar">JD</div>
-                        <div class="client-info">
-                            <h4>Julien Dubois</h4>
-                            <span>CEO, TechCorp</span>
+        <section id="projets" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nos Réalisations</h2>
+                    <p class="section-subtitle">Découvrez quelques-uns de nos projets récents</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <span class="project-category">E-commerce</span>
+                            <div class="project-icon">🛒</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Boutique Mode Élégance</h3>
+                            <p>Plateforme e-commerce complète avec paiement sécurisé et gestion des stocks en temps réel.</p>
                         </div>
                     </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Une collaboration exceptionnelle. Le site livré dépasse toutes nos attentes. Merci pour votre professionnalisme."</p>
-                    <div class="client">
-                        <div class="client-avatar">ML</div>
-                        <div class="client-info">
-                            <h4>Marie Laurent</h4>
-                            <span>Directrice Marketing, E-commerce Plus</span>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <span class="project-category">Application Web</span>
+                            <div class="project-icon">📊</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Dashboard Finance Pro</h3>
+                            <p>Application de gestion financière avec tableaux de bord interactifs et rapports automatisés.</p>
                         </div>
                     </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"L'application mobile développée par NovaTech est un succès. Nos utilisateurs la adorent. Un partenaire de confiance."</p>
-                    <div class="client">
-                        <div class="client-avatar">AM</div>
-                        <div class="client-info">
-                            <h4>Alex Martin</h4>
-                            <span>Fondateur, StartupX</span>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <span class="project-category">Site Institutionnel</span>
+                            <div class="project-icon">🏢</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Groupe Architectural</h3>
+                            <p>Site vitrine immersif avec portfolio interactif et système de prise de rendez-vous.</p>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Contactez-Nous</h2>
-                <p>Parlons de votre projet</p>
-            </div>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="info-item">
-                        <div class="info-icon">📍</div>
-                        <div>
-                            <h4>Adresse</h4>
-                            <p>123 Avenue de la Technologie<br>75001 Paris, France</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-icon">📧</div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>contact@novatech.fr</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-icon">📞</div>
-                        <div>
-                            <h4>Téléphone</h4>
-                            <p>+33 1 23 45 67 89</p>
-                        </div>
-                    </div>
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Contactez-nous</h2>
+                    <p class="section-subtitle">Parlons de votre projet digital</p>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <label for="name">Nom complet</label>
-                        <input type="text" id="name" placeholder="Votre nom" required>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-text">
+                                <h4>Adresse</h4>
+                                <p>123 Rue de l'Innovation<br>75001 Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div class="info-text">
+                                <h4>Téléphone</h4>
+                                <p>+33 1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">✉️</div>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>contact@horizondigital.fr</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" placeholder="votre@email.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Sujet</label>
-                        <input type="text" id="subject" placeholder="Sujet de votre message">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary full-width">Envoyer le message</button>
-                </form>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sujet">Sujet</label>
+                            <input type="text" id="sujet" name="sujet" placeholder="Sujet de votre demande" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-col">
-                <a href="#" class="logo">Nova<span>Tech</span></a>
-                <p>Votre partenaire de confiance pour la transformation digitale.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Liens Rapides</h4>
-                <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#apropos">À Propos</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Services</h4>
-                <ul>
-                    <li><a href="#">Développement Web</a></li>
-                    <li><a href="#">Applications Mobiles</a></li>
-                    <li><a href="#">Cloud Computing</a></li>
-                    <li><a href="#">Design UI/UX</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Suivez-Nous</h4>
-                <div class="social-links">
-                    <a href="#" aria-label="Facebook">📘</a>
-                    <a href="#" aria-label="Twitter">🐦</a>
-                    <a href="#" aria-label="LinkedIn">💼</a>
-                    <a href="#" aria-label="GitHub">🐙</a>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <span class="logo-icon">H</span>
+                        <span class="logo-text">Horizon Digital</span>
+                    </div>
+                    <p>Votre partenaire digital de confiance pour des solutions web innovantes et performantes.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Liens rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#projets">Projets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Développement Web</a></li>
+                        <li><a href="#">Design UI/UX</a></li>
+                        <li><a href="#">SEO & Marketing</a></li>
+                        <li><a href="#">Hébergement</a></li>
+                        <li><a href="#">Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Twitter">t</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="Instagram">ig</a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2024 NovaTech. Tous droits réservés.</p>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Horizon Digital. Tous droits réservés.</p>
+            </div>
         </div>
     </footer>
-
-    <!-- Back to Top Button -->
-    <button id="back-to-top" class="back-to-top" aria-label="Retour en haut">↑</button>
-
 </body>
 </html>
