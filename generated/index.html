@@ -1,759 +1,322 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOVA — Studio de design & tecnologia</title>
-  <meta name="description" content="NOVA est un studio indépendant qui conçoit des expériences web, des systèmes de marque et des produits numériques durables.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon - Solutions Digitales Innovantes</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Grain overlay -->
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- Nav -->
-  <header class="nav" id="top">
-    <div class="nav__inner container">
-      <a href="#top" class="brand">
-        <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">NOVA</span>
-        <span class="brand__dot">.</span>
-      </a>
-
-      <nav class="nav__links" aria-label="Navigation principale">
-        <a href="#services">Services</a>
-        <a href="#work">Projets</a>
-        <a href="#process">Méthode</a>
-        <a href="#team">Studio</a>
-        <a href="#journal">Journal</a>
-      </nav>
-
-      <div class="nav__meta">
-        <span class="nav__clock" id="clock">—:—:—</span>
-        <a href="#contact" class="btn btn--ghost">
-          Discutons
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-            <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
-        <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false" id="burger">
-          <span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#services">Services</a>
-    <a href="#work">Projets</a>
-    <a href="#process">Méthode</a>
-    <a href="#team">Studio</a>
-    <a href="#journal">Journal</a>
-    <a href="#contact">Contact</a>
-  </div>
-
-  <main>
-
-    <!-- HERO -->
-    <section class="hero" id="hero">
-      <div class="hero__grid container">
-        <div class="hero__left">
-          <div class="hero__eyebrow">
-            <span class="pulse"></span>
-            <span>Studio indépendant — Paris &amp; Lisbonne</span>
-          </div>
-
-          <h1 class="hero__title">
-            <span class="line"><span class="line__inner">Des idées</span></span>
-            <span class="line"><span class="line__inner">qui <em>respirent</em>,</span></span>
-            <span class="line"><span class="line__inner">des interfaces</span></span>
-            <span class="line"><span class="line__inner">qui <em>durent</em>.</span></span>
-          </h1>
-
-          <p class="hero__lede">
-            NOVA est un studio de design et de développement qui imagine des marques,
-            des produits numériques et des expériences web — avec une obsession du détail
-            et du long terme.
-          </p>
-
-          <div class="hero__cta">
-            <a href="#contact" class="btn btn--primary">
-              Lancer un projet
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <a href="#work" class="btn btn--ghost">Voir nos projets</a>
-          </div>
-
-          <div class="hero__stats">
-            <div class="stat">
-              <span class="stat__num" data-count="128">0</span>
-              <span class="stat__label">projets livrés</span>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Horizon</span>
             </div>
-            <div class="stat">
-              <span class="stat__num" data-count="11">0</span>
-              <span class="stat__label">années d'expérience</span>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="btn btn-primary">Demander un devis</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Nouvelle génération digitale</span>
+                <h1>Transformez votre entreprise avec des solutions <span class="highlight">innovantes</span></h1>
+                <p>Horizon accompagne les entreprises dans leur transformation numérique grâce à des technologies de pointe et une expertise reconnue.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Découvrir nos services</button>
+                    <button class="btn btn-outline">Voir nos réalisations</button>
+                </div>
             </div>
-            <div class="stat">
-              <span class="stat__num" data-count="24">0</span>
-              <span class="stat__label">prix &amp; distinctions</span>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon">📊</div>
+                    <div class="card-info">
+                        <h4>Analytics</h4>
+                        <p>+120% Performance</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">🚀</div>
+                    <div class="card-info">
+                        <h4>Launch</h4>
+                        <p>Déploiement rapide</p>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🔒</div>
+                    <div class="card-info">
+                        <h4>Sécurité</h4>
+                        <p>Protection avancée</p>
+                    </div>
+                </div>
             </div>
-            <div class="stat">
-              <span class="stat__num" data-count="42">0</span>
-              <span class="stat__label">pays touchés</span>
-            </div>
-          </div>
         </div>
-
-        <div class="hero__right">
-          <figure class="hero__figure">
-            <div class="hero__frame">
-              <img src="https://picsum.photos/seed/nova-studio-workspace/900/1100" alt="Espace de travail du studio NOVA" class="kenburns">
-            </div>
-            <figcaption class="hero__caption">
-              <span class="hero__caption__kicker">Studio — Paris, 11e</span>
-              <span>Photographie interne, 2024</span>
-            </figcaption>
-            <div class="hero__badge" aria-hidden="true">
-              <span>Devis · 2025</span>
-              <span class="hero__badge__ring"></span>
-            </div>
-          </figure>
-
-          <div class="hero__ticker" aria-hidden="true">
-            <div class="hero__ticker__track">
-              <span>Branding</span><span>·</span>
-              <span>Design System</span><span>·</span>
-              <span>Web</span><span>·</span>
-              <span>Motion</span><span>·</span>
-              <span>Produit</span><span>·</span>
-              <span>Recherche</span><span>·</span>
-              <span>Branding</span><span>·</span>
-              <span>Design System</span><span>·</span>
-              <span>Web</span><span>·</span>
-              <span>Motion</span><span>·</span>
-              <span>Produit</span><span>·</span>
-              <span>Recherche</span><span>·</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero__scroll" aria-hidden="true">
-        <span>Scroll</span>
-        <span class="hero__scroll__line"></span>
-      </div>
     </section>
 
-    <!-- MARQUEE -->
-    <section class="marquee" aria-label="Nos domaines">
-      <div class="marquee__track">
-        <span>Identité de marque</span>
-        <span>—</span>
-        <span>Design d'interface</span>
-        <span>—</span>
-        <span>Développement web</span>
-        <span>—</span>
-        <span>Motion design</span>
-        <span>—</span>
-        <span>Stratégie produit</span>
-        <span>—</span>
-        <span>Design system</span>
-        <span>—</span>
-        <span>Recherche utilisateur</span>
-        <span>—</span>
-        <span>Identité de marque</span>
-        <span>—</span>
-        <span>Design d'interface</span>
-        <span>—</span>
-        <span>Développement web</span>
-        <span>—</span>
-        <span>Motion design</span>
-        <span>—</span>
-        <span>Stratégie produit</span>
-        <span>—</span>
-        <span>Design system</span>
-        <span>—</span>
-        <span>Recherche utilisateur</span>
-        <span>—</span>
-      </div>
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3>250+</h3>
+                <p>Projets réalisés</p>
+            </div>
+            <div class="stat-item">
+                <h3>98%</h3>
+                <p>Taux de satisfaction</p>
+            </div>
+            <div class="stat-item">
+                <h3>15</h3>
+                <p>Années d'expérience</p>
+            </div>
+            <div class="stat-item">
+                <h3>40+</h3>
+                <p>Experts certifiés</p>
+            </div>
+        </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="services" id="services">
-      <div class="services__grid container">
-        <aside class="services__intro">
-          <span class="kicker">01 — Services</span>
-          <h2 class="section-title">
-            <span class="line"><span class="line__inner">Ce que</span></span>
-            <span class="line"><span class="line__inner">nous <em>faisons</em></span></span>
-          </h2>
-          <p class="section-lede">
-            Nous travaillons en équipes resserrées, du premier brief jusqu'au lancement.
-            Chaque engagement est accompagné de la stratégie à la mise en production.
-          </p>
-          <a href="#process" class="link-arrow">
-            Découvrir notre méthode
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </aside>
-
-        <div class="services__list">
-          <article class="service" data-service="01">
-            <header>
-              <span class="service__num">01</span>
-              <h3 class="service__title">Identité &amp; marque</h3>
-            </header>
-            <p class="service__desc">
-              Positionnement, plateforme verbale, système visuel. Nous construisons des
-              marques qui tiennent le coup dans le temps.
-            </p>
-            <div class="service__tags">
-              <span>Strategy</span><span>Naming</span><span>Logo</span><span>Voice</span><span>Guidelines</span>
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nos Expertises</span>
+                <h2>Des solutions complètes pour votre croissance</h2>
+                <p>Découvrez notre gamme de services conçus pour répondre à tous vos besoins numériques.</p>
             </div>
-          </article>
-
-          <article class="service" data-service="02">
-            <header>
-              <span class="service__num">02</span>
-              <h3 class="service__title">Design d'interface</h3>
-            </header>
-            <p class="service__desc">
-              Sites web, applications, produits SaaS. Des interfaces claires,
-              accessibles, et pensées pour la performance.
-            </p>
-            <div class="service__tags">
-              <span>UX</span><span>UI</span><span>Design system</span><span>Prototypage</span><span>Accessibilité</span>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Développement Web</h3>
+                    <p>Applications web modernes, performantes et scalables, conçues pour offrir la meilleure expérience utilisateur.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Applications Mobiles</h3>
+                    <p>Développement d'applications iOS et Android natives ou cross-platform avec une interface intuitive.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">☁️</div>
+                    <h3>Cloud & Infrastructure</h3>
+                    <p>Mise en place d'infrastructures cloud robustes, sécurisées et optimisées pour vos besoins spécifiques.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>Intelligence Artificielle</h3>
+                    <p>Intégration de solutions IA pour automatiser vos processus et prendre des décisions éclairées.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Design UX/UI</h3>
+                    <p>Création d'interfaces élégantes et fonctionnelles centrées sur l'expérience utilisateur.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Cybersécurité</h3>
+                    <p>Protection de vos données et systèmes contre les menaces avec des solutions de sécurité avancées.</p>
+                    <a href="#" class="service-link">En savoir plus →</a>
+                </div>
             </div>
-          </article>
-
-          <article class="service" data-service="03">
-            <header>
-              <span class="service__num">03</span>
-              <h3 class="service__title">Développement web</h3>
-            </header>
-            <p class="service__desc">
-              Sites sur mesure, e-commerce, portails. Code propre, rapide,
-              maintenable — hébergé durablement.
-            </p>
-            <div class="service__tags">
-              <span>HTML/CSS</span><span>JavaScript</span><span>Headless CMS</span><span>Performance</span><span>SEO</span>
-            </div>
-          </article>
-
-          <article class="service" data-service="04">
-            <header>
-              <span class="service__num">04</span>
-              <h3 class="service__title">Motion &amp; 3D</h3>
-            </header>
-            <p class="service__desc">
-              Micro-interactions, animations narratives, scènes 3D.
-              Le mouvement comme langage, pas comme ornement.
-            </p>
-            <div class="service__tags">
-              <span>WebGL</span><span>After Effects</span><span>Blender</span><span>Lottie</span><span>Sound design</span>
-            </div>
-          </article>
-
-          <article class="service" data-service="05">
-            <header>
-              <span class="service__num">05</span>
-              <h3 class="service__title">Stratégie produit</h3>
-            </header>
-            <p class="service__desc">
-              Audit, recherche utilisateur, roadmap. Nous aidons les équipes
-              à prendre les bonnes décisions, au bon moment.
-            </p>
-            <div class="service__tags">
-              <span>Audit UX</span><span>Research</span><span>Roadmap</span><span>Tests</span><span>Métriques</span>
-            </div>
-          </article>
         </div>
-      </div>
     </section>
 
-    <!-- WORK / GALLERY -->
-    <section class="work" id="work">
-      <div class="container">
-        <header class="work__head">
-          <span class="kicker">02 — Projets sélectionnés</span>
-          <h2 class="section-title">
-            <span class="line"><span class="line__inner">Travaux</span></span>
-            <span class="line"><span class="line__inner">récents</span></span>
-          </h2>
-        </header>
-      </div>
-
-      <div class="work__grid container">
-        <a href="#" class="work__card work__card--wide">
-          <div class="work__media">
-            <img src="https://picsum.photos/seed/nova-project-atlas-banking/1400/900" alt="Projet Atlas — application bancaire">
-          </div>
-          <div class="work__meta">
-            <span class="work__year">2025</span>
-            <h3 class="work__title">Atlas Banking</h3>
-            <p class="work__tag">Identité · Produit · Web</p>
-          </div>
-        </a>
-
-        <a href="#" class="work__card">
-          <div class="work__media">
-            <img src="https://picsum.photos/seed/nova-project-cerise-croissant/900/1100" alt="Projet Cerise — marque de boulangerie">
-          </div>
-          <div class="work__meta">
-            <span class="work__year">2024</span>
-            <h3 class="work__title">Cerise</h3>
-            <p class="work__tag">Branding · Packaging</p>
-          </div>
-        </a>
-
-        <a href="#" class="work__card">
-          <div class="work__media">
-            <img src="https://picsum.photos/seed/nova-project-lumen-energy/900/1100" alt="Projet Lumen — startup énergie">
-          </div>
-          <div class="work__meta">
-            <span class="work__year">2024</span>
-            <h3 class="work__title">Lumen</h3>
-            <p class="work__tag">Site · Motion · SEO</p>
-          </div>
-        </a>
-
-        <a href="#" class="work__card">
-          <div class="work__media">
-            <img src="https://picsum.photos/seed/nova-project-orbit-saas/900/1100" alt="Projet Orbit — plateforme SaaS">
-          </div>
-          <div class="work__meta">
-            <span class="work__year">2024</span>
-            <h3 class="work__title">Orbit</h3>
-            <p class="work__tag">Design system · Produit</p>
-          </div>
-        </a>
-
-        <a href="#" class="work__card work__card--wide work__card--reverse">
-          <div class="work__media">
-            <img src="https://picsum.photos/seed/nova-project-maison-architecture/1400/900" alt="Projet Maison — cabinet d'architecture">
-          </div>
-          <div class="work__meta">
-            <span class="work__year">2023</span>
-            <h3 class="work__title">Maison</h3>
-            <p class="work__tag">Site éditorial · 3D</p>
-          </div>
-        </a>
-
-        <a href="#" class="work__card">
-          <div class="work__media">
-            <img src="https://picsum.photos/seed/nova-project-nocturne-music/900/1100" alt="Projet Nocturne — label musical">
-          </div>
-          <div class="work__meta">
-            <span class="work__year">2023</span>
-            <h3 class="work__title">Nocturne</h3>
-            <p class="work__tag">Identité · Web · Son</p>
-          </div>
-        </a>
-      </div>
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container about-content">
+            <div class="about-text">
+                <span class="section-tag">À Propos de Nous</span>
+                <h2>Une expertise reconnue au service de votre réussite</h2>
+                <p>Depuis 2010, Horizon accompagne les entreprises de toutes tailles dans leur transformation digitale. Notre équipe de passionnés met son savoir-faire à votre service pour créer des solutions sur mesure.</p>
+                <ul class="about-features">
+                    <li><span>✓</span> Agilité et réactivité dans la gestion de projet</li>
+                    <li><span>✓</span> Technologies de pointe et meilleures pratiques</li>
+                    <li><span>✓</span> Accompagnement personnalisé de A à Z</li>
+                    <li><span>✓</span> Support technique 24/7 disponible</li>
+                </ul>
+                <button class="btn btn-primary">Notre histoire</button>
+            </div>
+            <div class="about-visual">
+                <div class="about-image"></div>
+                <div class="experience-badge">
+                    <h3>15+</h3>
+                    <p>Ans d'expérience</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="process" id="process">
-      <div class="container">
-        <header class="process__head">
-          <span class="kicker">03 — Méthode</span>
-          <h2 class="section-title">
-            <span class="line"><span class="line__inner">Comment</span></span>
-            <span class="line"><span class="line__inner">nous <em>travaillons</em></span></span>
-          </h2>
-        </header>
-
-        <div class="process__grid">
-          <ol class="process__steps">
-            <li class="step is-active" data-step="01">
-              <span class="step__num">01</span>
-              <h3 class="step__title">Écouter</h3>
-              <p class="step__desc">
-                Immersion dans votre contexte, vos utilisateurs, vos contraintes.
-                Nous partons de ce qui existe, pas de ce qu'on imagine.
-              </p>
-            </li>
-            <li class="step" data-step="02">
-              <span class="step__num">02</span>
-              <h3 class="step__title">Cadrer</h3>
-              <p class="step__desc">
-                Nous définissons ensemble les objectifs, le périmètre, les
-                jalons. Un document clair, pas un livrable interminable.
-              </p>
-            </li>
-            <li class="step" data-step="03">
-              <span class="step__num">03</span>
-              <h3 class="step__title">Concevoir</h3>
-              <p class="step__desc">
-                Exploration, prototypes, itérations. Nous montrons tôt,
-                nous corrigeons vite, nous validons ensemble.
-              </p>
-            </li>
-            <li class="step" data-step="04">
-              <span class="step__num">04</span>
-              <h3 class="step__title">Construire</h3>
-              <p class="step__desc">
-                Développement, intégration, tests. Nous livrons un produit
-                prêt, documenté, et maintenable par vos équipes.
-              </p>
-            </li>
-            <li class="step" data-step="05">
-              <span class="step__num">05</span>
-              <h3 class="step__title">Accompagner</h3>
-              <p class="step__desc">
-                Lancement, mesure, itération. Nous restons à vos côtés
-                après le go-live, parce que le produit vit.
-              </p>
-            </li>
-          </ol>
-
-          <div class="process__visual">
-            <div class="process__ring" aria-hidden="true">
-              <span class="process__ring__dot" data-step="01"></span>
-              <span class="process__ring__dot" data-step="02"></span>
-              <span class="process__ring__dot" data-step="03"></span>
-              <span class="process__ring__dot" data-step="04"></span>
-              <span class="process__ring__dot" data-step="05"></span>
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Témoignages</span>
+                <h2>Ce que nos clients disent de nous</h2>
             </div>
-            <div class="process__readout">
-              <span class="process__readout__num">01</span>
-              <span class="process__readout__label">Écouter</span>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Horizon a transformé notre présence en ligne. Leur équipe est professionnelle, réactive et les résultats dépassent nos attentes."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MD</div>
+                        <div class="author-info">
+                            <h4>Marie Dupont</h4>
+                            <p>CEO, TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Le développement de notre application mobile a été un succès total. Une collaboration fluide et un produit final excellent."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JB</div>
+                        <div class="author-info">
+                            <h4>Julien Bernard</h4>
+                            <p>CTO, StartupLab</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Grâce à leur expertise en cloud, nous avons réduit nos coûts de 40% tout en améliorant la performance de nos services."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SL</div>
+                        <div class="author-info">
+                            <h4>Sophie Laurent</h4>
+                            <p>Directrice IT, FinancePlus</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
     </section>
 
-    <!-- QUOTE / CLIENTS -->
-    <section class="clients">
-      <div class="container">
-        <blockquote class="quote">
-          <p class="quote__text">
-            «&nbsp;NOVA a repensé notre présence digitale de fond en comble.
-            Le résultat dépasse ce que nous imaginions — et surtout, il tient.
-            Un an après le lancement, tout est toujours aussi fluide.
-            »
-          </p>
-          <footer class="quote__foot">
-            <img src="https://picsum.photos/seed/nova-client-emma-direkt/120/120" alt="Portrait de Emma Direkt">
-            <div>
-              <span class="quote__name">Emma Direkt</span>
-              <span class="quote__role">Directrice produit — Atlas Banking</span>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container contact-content">
+            <div class="contact-info">
+                <span class="section-tag">Contact</span>
+                <h2>Parlons de votre projet</h2>
+                <p>Notre équipe est disponible pour répondre à toutes vos questions et discuter de vos besoins spécifiques.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h4>Adresse</h4>
+                            <p>123 Avenue de l'Innovation<br>75001 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">
+                            <h4>Téléphone</h4>
+                            <p>+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>contact@horizon-digital.fr</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </footer>
-        </blockquote>
-
-        <div class="clients__row">
-          <span class="clients__label">Ils nous font confiance</span>
-          <ul class="clients__logos" aria-label="Nos clients">
-            <li>Atlas</li>
-            <li>Cerise</li>
-            <li>Lumen</li>
-            <li>Orbit</li>
-            <li>Maison</li>
-            <li>Nocturne</li>
-            <li>Fjord</li>
-            <li>Borealis</li>
-          </ul>
+            
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="votre@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" placeholder="+33 6 12 34 56 78">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+                </form>
+            </div>
         </div>
-      </div>
     </section>
 
-    <!-- TEAM -->
-    <section class="team" id="team">
-      <div class="container">
-        <header class="team__head">
-          <span class="kicker">04 — Studio</span>
-          <h2 class="section-title">
-            <span class="line"><span class="line__inner">Le studio</span></span>
-          </h2>
-          <p class="section-lede">
-            Une équipe resserrée de douze personnes, entre Paris et Lisbonne.
-            Designers, développeurs, stratèges — pas de sous-traitance.
-          </p>
-        </header>
-
-        <div class="team__grid">
-          <article class="team__card">
-            <div class="team__photo">
-              <img src="https://picsum.photos/seed/nova-team-lea-founder/600/720" alt="Léa Morel, fondatrice">
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-icon">◆</span>
+                    <span class="logo-text">Horizon</span>
+                </div>
+                <p>Votre partenaire de confiance pour la transformation digitale de votre entreprise.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="GitHub">⌘</a>
+                    <a href="#" aria-label="Facebook">f</a>
+                </div>
             </div>
-            <div class="team__info">
-              <h3 class="team__name">Léa Morel</h3>
-              <p class="team__role">Fondatrice · Direction créative</p>
+            
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Développement Web</a></li>
+                    <li><a href="#">Applications Mobiles</a></li>
+                    <li><a href="#">Cloud & Infrastructure</a></li>
+                    <li><a href="#">Intelligence Artificielle</a></li>
+                </ul>
             </div>
-          </article>
-
-          <article class="team__card">
-            <div class="team__photo">
-              <img src="https://picsum.photos/seed/nova-team-marcus-tech/600/720" alt="Marcus Feld, directeur technique">
+            
+            <div class="footer-col">
+                <h4>Entreprise</h4>
+                <ul>
+                    <li><a href="#">À Propos</a></li>
+                    <li><a href="#">Carrières</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Partenaires</a></li>
+                </ul>
             </div>
-            <div class="team__info">
-              <h3 class="team__name">Marcus Feld</h3>
-              <p class="team__role">Directeur technique</p>
+            
+            <div class="footer-col">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#">Mentions Légales</a></li>
+                    <li><a href="#">Politique de Confidentialité</a></li>
+                    <li><a href="#">CGV</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
             </div>
-          </article>
-
-          <article class="team__card">
-            <div class="team__photo">
-              <img src="https://picsum.photos/seed/nova-team-ana-design/600/720" alt="Ana Costa, lead designer">
-            </div>
-            <div class="team__info">
-              <h3 class="team__name">Ana Costa</h3>
-              <p class="team__role">Lead designer · Produit</p>
-            </div>
-          </article>
-
-          <article class="team__card">
-            <div class="team__photo">
-              <img src="https://picsum.photos/seed/nova-team-thomas-motion/600/720" alt="Thomas Lindqvist, motion designer">
-            </div>
-            <div class="team__info">
-              <h3 class="team__name">Thomas Lindqvist</h3>
-              <p class="team__role">Motion &amp; 3D</p>
-            </div>
-          </article>
-
-          <article class="team__card">
-            <div class="team__photo">
-              <img src="https://picsum.photos/seed/nova-team-sara-strategy/600/720" alt="Sara Bender, stratège">
-            </div>
-            <div class="team__info">
-              <h3 class="team__name">Sara Bender</h3>
-              <p class="team__role">Stratégie &amp; recherche</p>
-            </div>
-          </article>
-
-          <article class="team__card team__card--more">
-            <div class="team__more">
-              <span class="team__more__num">+7</span>
-              <p>designers, développeurs<br>et stratèges</p>
-              <a href="#contact" class="link-arrow">
-                Nous rejoindre
-                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                  <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            </div>
-          </article>
         </div>
-      </div>
-    </section>
-
-    <!-- JOURNAL -->
-    <section class="journal" id="journal">
-      <div class="container journal__head">
-        <span class="kicker">05 — Journal</span>
-        <h2 class="section-title">
-          <span class="line"><span class="line__inner">Notes &amp; réflexions</span></span>
-        </h2>
-      </div>
-
-      <div class="journal__grid container">
-        <a href="#" class="post post--featured">
-          <div class="post__media">
-            <img src="https://picsum.photos/seed/nova-journal-typographie/1200/800" alt="Article sur la typographie">
-          </div>
-          <div class="post__body">
-            <span class="post__meta">Essai · 8 min</span>
-            <h3 class="post__title">La typographie comme interface — et non comme ornement</h3>
-            <p class="post__excerpt">
-              Pourquoi les grandes marques numériques de la décennie partagent un point
-              commun : un choix typographique assumé, servi avec précision.
-            </p>
-            <span class="post__date">12 mars 2025</span>
-          </div>
-        </a>
-
-        <a href="#" class="post">
-          <span class="post__meta">Retour d'expérience · 5 min</span>
-          <h3 class="post__title">Réinventer Atlas : 90 jours de refonte produit</h3>
-          <div class="post__foot">
-            <img src="https://picsum.photos/seed/nova-journal-atlas/120/120" alt="">
-            <span class="post__date">28 fév. 2025</span>
-          </div>
-        </a>
-
-        <a href="#" class="post">
-          <span class="post__meta">Guide · 12 min</span>
-          <h3 class="post__title">Construire un design system qui vit</h3>
-          <div class="post__foot">
-            <img src="https://picsum.photos/seed/nova-journal-system/120/120" alt="">
-            <span class="post__date">09 fév. 2025</span>
-          </div>
-        </a>
-
-        <a href="#" class="post">
-          <span class="post__meta">Interview · 6 min</span>
-          <h3 class="post__title">Parler avec des utilisateurs, vraiment</h3>
-          <div class="post__foot">
-            <img src="https://picsum.photos/seed/nova-journal-research/120/120" alt="">
-            <span class="post__date">18 jan. 2025</span>
-          </div>
-        </a>
-
-        <a href="#" class="post">
-          <span class="post__meta">Opinion · 4 min</span>
-          <h3 class="post__title">Pourquoi nous avons arrêté de faire des slides</h3>
-          <div class="post__foot">
-            <img src="https://picsum.photos/seed/nova-journal-slides/120/120" alt="">
-            <span class="post__date">02 jan. 2025</span>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-      <div class="container contact__grid">
-        <div class="contact__intro">
-          <span class="kicker">06 — Contact</span>
-          <h2 class="section-title section-title--light">
-            <span class="line"><span class="line__inner">Parlons</span></span>
-            <span class="line"><span class="line__inner">de <em>votre projet</em></span></span>
-          </h2>
-          <p class="contact__lede">
-            Un brief à nous confier, une question, une idée à explorer ?
-            Écrivez-nous — nous répondons sous 48h ouvrées.
-          </p>
-
-          <ul class="contact__info">
-            <li>
-              <span class="contact__info__k">Email</span>
-              <a href="mailto:hello@nova.studio">hello@nova.studio</a>
-            </li>
-            <li>
-              <span class="contact__info__k">Téléphone</span>
-              <a href="tel:+33142000000">+33 1 42 00 00 00</a>
-            </li>
-            <li>
-              <span class="contact__info__k">Paris</span>
-              <span>14 rue de l'Équerre, 75011 Paris</span>
-            </li>
-            <li>
-              <span class="contact__info__k">Lisbonne</span>
-              <span>Rua da Prata 88, 1100-427 Lisboa</span>
-            </li>
-          </ul>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Horizon Digital. Tous droits réservés.</p>
+            </div>
         </div>
-
-        <form class="form" novalidate>
-          <div class="form__row">
-            <label class="field">
-              <span class="field__label">Nom complet</span>
-              <input type="text" name="name" required placeholder="Camille Laurent">
-            </label>
-            <label class="field">
-              <span class="field__label">Email</span>
-              <input type="email" name="email" required placeholder="camille@entreprise.com">
-            </label>
-          </div>
-
-          <div class="form__row">
-            <label class="field">
-              <span class="field__label">Entreprise</span>
-              <input type="text" name="company" placeholder="Nom de l'entreprise">
-            </label>
-            <label class="field">
-              <span class="field__label">Budget indicatif</span>
-              <select name="budget">
-                <option value="">Sélectionner…</option>
-                <option>Moins de 10 k€</option>
-                <option>10 – 30 k€</option>
-                <option>30 – 80 k€</option>
-                <option>Plus de 80 k€</option>
-              </select>
-            </label>
-          </div>
-
-          <label class="field">
-            <span class="field__label">Votre projet</span>
-            <textarea name="message" rows="5" required placeholder="Décrivez votre projet, vos objectifs, vos contraintes…"></textarea>
-          </label>
-
-          <label class="form__check">
-            <input type="checkbox" name="terms" required>
-            <span>J'accepte d'être recontacté·e pour ce projet.</span>
-          </label>
-
-          <button type="submit" class="btn btn--primary btn--submit">
-            Envoyer le message
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-        </form>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer__top container">
-      <div class="footer__brand">
-        <span class="brand brand--footer">
-          <span class="brand__mark" aria-hidden="true"></span>
-          <span class="brand__name">NOVA</span>
-          <span class="brand__dot">.</span>
-        </span>
-        <p class="footer__tag">Studio de design &amp; développement.<br>Paris — Lisbonne</p>
-      </div>
-
-      <div class="footer__cols">
-        <div class="footer__col">
-          <h4 class="footer__h">Studio</h4>
-          <a href="#services">Services</a>
-          <a href="#work">Projets</a>
-          <a href="#process">Méthode</a>
-          <a href="#team">Équipe</a>
-        </div>
-        <div class="footer__col">
-          <h4 class="footer__h">Ressources</h4>
-          <a href="#journal">Journal</a>
-          <a href="#">Manifeste</a>
-          <a href="#">Recrutement</a>
-          <a href="#">Presse</a>
-        </div>
-        <div class="footer__col">
-          <h4 class="footer__h">Suivre</h4>
-          <a href="#">Instagram</a>
-          <a href="#">LinkedIn</a>
-          <a href="#">Dribbble</a>
-          <a href="#">GitHub</a>
-        </div>
-        <div class="footer__col">
-          <h4 class="footer__h">Newsletter</h4>
-          <p class="footer__news-p">Une lettre par mois, sans bruit.</p>
-          <form class="footer__news" aria-label="S'inscrire à la newsletter">
-            <input type="email" placeholder="votre@email.com" required>
-            <button type="submit" aria-label="S'inscrire">→</button>
-          </form>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer__bottom container">
-      <span>© 2025 NOVA Studio — Tous droits réservés</span>
-      <span class="footer__mid">
-        <a href="#">Mentions légales</a>
-        <a href="#">Confidentialité</a>
-        <a href="#">Cookies</a>
-      </span>
-      <span>
-        <a href="#top">Retour en haut ↑</a>
-      </span>
-    </div>
-  </footer>
+    </footer>
 
 </body>
 </html>
