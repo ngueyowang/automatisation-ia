@@ -3,55 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site Web Générique</title>
+    <title>Site Web Professionnel</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
         <nav>
-            <div class="logo">Logo</div>
+            <div class="logo">
+                <a href="#accueil">Ma Société</a>
+            </div>
             <ul class="nav-links">
                 <li><a href="#accueil">Accueil</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#apropos">À Propos</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </nav>
     </header>
 
     <main>
         <section id="accueil" class="hero">
-            <h1>Bienvenue sur notre site</h1>
-            <p>Une section d'accueil pour présenter votre activité.</p>
-            <a href="#services" class="btn">Découvrir nos services</a>
+            <div class="hero-content">
+                <h1>Bienvenue sur notre site</h1>
+                <p>Spécialistes de la création de sites web modernes et professionnels.</p>
+                <a href="#contact" class="btn-primary">Demander un devis</a>
+            </div>
         </section>
 
         <section id="services" class="services">
-            <h2>Nos Services</h2>
-            <div class="service-grid">
-                <div class="service-card">
-                    <h3>Service 1</h3>
-                    <p>Description du premier service.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Service 2</h3>
-                    <p>Description du deuxième service.</p>
+            <div class="container">
+                <h2>Nos Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🌐</div>
+                        <h3>Développement Web</h3>
+                        <p>Création de sites web sur mesure, rapides et responsives.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>Design Graphique</h3>
+                        <p>Identité visuelle et design UI/UX de haute qualité.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Applications Mobiles</h3>
+                        <p>Développement d'applications iOS et Android.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <section id="apropos" class="apropos">
+            <div class="container">
+                <h2>À Propos de Nous</h2>
+                <p>Notre agence est spécialisée dans le développement de solutions digitales innovantes. Nous accompagnons nos clients dans la digitalisation de leur activité avec des solutions sur mesure.</p>
+            </div>
+        </section>
+
         <section id="contact" class="contact">
-            <h2>Contactez-nous</h2>
-            <form>
-                <input type="text" name="nom" placeholder="Votre nom" required>
-                <input type="email" name="email" placeholder="Votre email" required>
-                <textarea name="message" placeholder="Votre message" required></textarea>
-                <button type="submit">Envoyer</button>
-            </form>
+            <div class="container">
+                <h2>Contactez-Nous</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                </form>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2023 Votre Entreprise. Tous droits réservés.</p>
+        <div class="container">
+            <p>&copy; 2023 Ma Société. Tous droits réservés.</p>
+        </div>
     </footer>
 </body>
 </html>
