@@ -3,322 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Expression - Créativité & Design</title>
+    <title>Site Web Professionnel</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <!-- Header & Navigation -->
-    <header class="header">
-        <nav class="nav-bar">
-            <div class="logo">
-                <span class="logo-icon">✒️</span>
-                <span class="logo-text">Expression</span>
-            </div>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MonSite</div>
             <ul class="nav-links">
-                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-                <li><a href="#apropos" class="nav-link">À Propos</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="nav-actions">
-                <a href="#contact" class="btn btn-primary">Démarrer un projet</a>
-                <button class="hamburger" id="hamburger" aria-label="Menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
         </nav>
     </header>
 
     <main>
-        <!-- Section Accueil / Hero -->
         <section id="accueil" class="hero">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <span class="badge">Créativité Sans Limites</span>
-                    <h1>Donnez vie à vos idées avec <span class="highlight">Expression</span></h1>
-                    <p>Nous transformons vos concepts en expériences visuelles mémorables. Design graphique, branding et communication digitale pour marquer les esprits.</p>
-                    <div class="hero-buttons">
-                        <a href="#portfolio" class="btn btn-primary">Voir nos réalisations</a>
-                        <a href="#contact" class="btn btn-outline">Discutons de votre projet</a>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <div class="abstract-shape shape-1"></div>
-                    <div class="abstract-shape shape-2"></div>
-                    <div class="abstract-shape shape-3"></div>
-                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Illustration créative de design graphique" class="hero-image">
-                </div>
-            </div>
+            <h1>Bienvenue sur MonSite</h1>
+            <p>Une solution professionnelle et moderne pour vos besoins.</p>
+            <a href="#contact" class="btn">Commencer</a>
         </section>
 
-        <!-- Section Services -->
         <section id="services" class="services">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-subtitle">Ce que nous faisons</span>
-                    <h2>Nos Services Créatifs</h2>
-                    <p>Une approche holistique pour votre identité visuelle et votre présence digitale.</p>
+            <h2>Nos Services</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <h3>Service 1</h3>
+                    <p>Description du premier service.</p>
                 </div>
-                <div class="services-grid">
-                    <article class="service-card">
-                        <div class="service-icon">🎨</div>
-                        <h3>Branding & Identité</h3>
-                        <p>Création de logos, chartes graphiques et systèmes visuels qui définissent la personnalité de votre marque.</p>
-                        <a href="#contact" class="link-arrow">En savoir plus →</a>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon">💻</div>
-                        <h3>Design Digital</h3>
-                        <p>Interfaces web et mobiles intuitives, esthétiques et centrées sur l'utilisateur pour maximiser l'engagement.</p>
-                        <a href="#contact" class="link-arrow">En savoir plus →</a>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon">📢</div>
-                        <h3>Communication</h3>
-                        <p>Affiches, réseaux sociaux, supports print et vidéos. Nous amplifions votre message avec impact.</p>
-                        <a href="#contact" class="link-arrow">En savoir plus →</a>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon">✍️</div>
-                        <h3>Écriture Créative</h3>
-                        <p>Rédaction de contenu, storytelling de marque et copywriting qui captivent votre audience.</p>
-                        <a href="#contact" class="link-arrow">En savoir plus →</a>
-                    </article>
+                <div class="service-item">
+                    <h3>Service 2</h3>
+                    <p>Description du deuxième service.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Service 3</h3>
+                    <p>Description du troisième service.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Section Portfolio -->
-        <section id="portfolio" class="portfolio">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-subtitle">Nos Réalisations</span>
-                    <h2>Portfolio Sélectionné</h2>
-                    <p>Découvrez quelques-uns de nos projets récents qui illustrent notre excellence créative.</p>
-                </div>
-                <div class="portfolio-grid">
-                    <div class="portfolio-item">
-                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Projet branding moderne">
-                        <div class="portfolio-overlay">
-                            <h4>Identité Visuelle Nova</h4>
-                            <span>Branding</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item">
-                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Design web e-commerce">
-                        <div class="portfolio-overlay">
-                            <h4>Plateforme ShopFlow</h4>
-                            <span>Design Web</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item">
-                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Campagne réseaux sociaux">
-                        <div class="portfolio-overlay">
-                            <h4>Campagne Social Media</h4>
-                            <span>Communication</span>
-                        </div>
-                    </div>
-                    <div class="portfolio-item">
-                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Illustration 3D abstraite">
-                        <div class="portfolio-overlay">
-                            <h4>Art Direction 3D</h4>
-                            <span>Design Créatif</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <section id="apropos" class="apropos">
+            <h2>À propos de nous</h2>
+            <p>Nous sommes une entreprise dédiée à fournir des services de haute qualité à nos clients.</p>
         </section>
 
-        <!-- Section À Propos -->
-        <section id="apropos" class="about">
-            <div class="container about-grid">
-                <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Équipe créative en réunion">
-                    <div class="experience-badge">
-                        <span class="number">10+</span>
-                        <span class="text">Années d'expérience</span>
-                    </div>
-                </div>
-                <div class="about-content">
-                    <span class="section-subtitle">Qui sommes-nous ?</span>
-                    <h2>L'Art de l'Expression Visuelle</h2>
-                    <p>Expression est une agence créative indépendante fondée sur la conviction que chaque marque a une histoire unique à raconter. Notre équipe passionnée de designers, développeurs et stratèges collabore étroitement avec vous pour créer des solutions qui résonnent.</p>
-                    <ul class="about-features">
-                        <li>
-                            <span class="check-icon">✓</span>
-                            <div>
-                                <h4>Approche Centrée Client</h4>
-                                <p>Votre satisfaction est notre priorité absolue.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="check-icon">✓</span>
-                            <div>
-                                <h4>Innovation Permanente</h4>
-                                <p>Nous restons à la pointe des tendances créatives.</p>
-                                </div>
-                        </li>
-                        <li>
-                            <span class="check-icon">✓</span>
-                            <div>
-                                <h4>Résultats Mesurables</h4>
-                                <p>Des créations qui génèrent un impact réel.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Contact -->
         <section id="contact" class="contact">
-            <div class="container contact-grid">
-                <div class="contact-info">
-                    <span class="section-subtitle">Contact</span>
-                    <h2>Parlons de votre projet</h2>
-                    <p>Prêt à transformer votre vision en réalité ? Contactez-nous pour un devis gratuit et sans engagement.</p>
-                    
-                    <div class="contact-details">
-                        <div class="detail-item">
-                            <span class="icon">📍</span>
-                            <div>
-                                <h4>Adresse</h4>
-                                <p>123 Rue de la Création, 75001 Paris, France</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <span class="icon">📧</span>
-                            <div>
-                                <h4>Email</h4>
-                                <p>hello@expression-agence.fr</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <span class="icon">📞</span>
-                            <div>
-                                <h4>Téléphone</h4>
-                                <p>+33 1 23 45 67 89</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form id="contactForm" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Nom complet</label>
-                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Sujet</label>
-                            <input type="text" id="subject" name="subject" placeholder="Ex: Création de logo" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
-                    </form>
-                </div>
-            </div>
+            <h2>Contactez-nous</h2>
+            <form>
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                
+                <button type="submit">Envoyer</button>
+            </form>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-col">
-                <div class="logo">
-                    <span class="logo-icon">✒️</span>
-                    <span class="logo-text">Expression</span>
-                </div>
-                <p>Agence créative spécialisée dans le design graphique, le branding et la communication digitale.</p>
-                <div class="social-links">
-                    <a href="#" aria-label="Facebook">f</a>
-                    <a href="#" aria-label="Instagram">ig</a>
-                    <a href="#" aria-label="LinkedIn">in</a>
-                    <a href="#" aria-label="Behance">be</a>
-                </div>
-            </div>
-            <div class="footer-col">
-                <h4>Liens Rapides</h4>
-                <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#apropos">À Propos</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Services</h4>
-                <ul>
-                    <li><a href="#services">Branding</a></li>
-                    <li><a href="#services">Design Web</a></li>
-                    <li><a href="#services">Communication</a></li>
-                    <li><a href="#services">Rédaction</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Légal</h4>
-                <ul>
-                    <li><a href="#">Mentions Légales</a></li>
-                    <li><a href="#">Politique de Confidentialité</a></li>
-                    <li><a href="#">CGV</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2023 Expression. Tous droits réservés.</p>
-            </div>
-        </div>
+    <footer>
+        <p>&copy; 2023 MonSite. Tous droits réservés.</p>
     </footer>
-
-    <script>
-        // Menu Burger Mobile
-        const hamburger = document.getElementById('hamburger');
-        const navLinks = document.querySelector('.nav-links');
-
-        if (hamburger) {
-            hamburger.addEventListener('click', () => {
-                navLinks.classList.toggle('active');
-                hamburger.classList.toggle('active');
-            });
-        }
-
-        // Fermer le menu au clic sur un lien
-        document.querySelectorAll('.nav-link').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                hamburger.classList.remove('active');
-            });
-        });
-
-        // Form submission (simulation)
-        const form = document.getElementById('contactForm');
-        if (form) {
-            form.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const btn = form.querySelector('button');
-                const originalText = btn.textContent;
-                btn.textContent = 'Envoi en cours...';
-                btn.disabled = true;
-                
-                setTimeout(() => {
-                    alert('Merci ! Votre message a bien été envoyé.');
-                    form.reset();
-                    btn.textContent = originalText;
-                    btn.disabled = false;
-                }, 1500);
-            });
-        }
-    </script>
 </body>
 </html>
