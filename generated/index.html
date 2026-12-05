@@ -7,80 +7,79 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
     <header class="header">
         <nav class="navbar container">
-            <a href="#" class="logo">Douceur d'Or</a>
+            <div class="logo">
+                <h1>Douceur d'Or</h1>
+            </div>
             <ul class="nav-menu">
                 <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#produits">Produits</a></li>
-                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#produits">Nos Délices</a></li>
+                <li><a href="#apropos">À Propos</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="nav-actions">
-                <button class="btn btn-primary">Commander maintenant</button>
-            </div>
+            <a href="#" class="btn-order">Commander maintenant</a>
         </nav>
     </header>
 
     <main>
-        <!-- Section Accueil / Hero -->
         <section id="accueil" class="hero">
-            <div class="hero-content container">
-                <h1>L'Art de la Pâtisserie</h1>
-                <p>Découvrez nos créations raffinées, faites avec passion et des ingrédients d'exception pour une expérience gustative inoubliable.</p>
-                <a href="#produits" class="btn btn-primary">Découvrir nos douceurs</a>
+            <div class="hero-content">
+                <h2>L'Art de la Pâtisserie Française</h2>
+                <p>Découvrez nos créations délicates, préparées avec passion et des ingrédients d'exception.</p>
+                <a href="#produits" class="btn-explore">Découvrir nos douceurs</a>
             </div>
             <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Assortiment de pâtisseries fines">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Assortiment de pâtisseries fines">
             </div>
         </section>
 
-        <!-- Section Produits -->
-        <section id="produits" class="products section-padding">
+        <section id="produits" class="products">
             <div class="container">
-                <div class="section-header">
-                    <h2>Nos Spécialités</h2>
-                    <p>Une sélection de nos meilleures créations</p>
-                </div>
-                <div class="products-grid">
+                <h2 class="section-title">Nos Spécialités</h2>
+                <p class="section-subtitle">Choisissez parmi nos créations les plus appréciées</p>
+                
+                <div class="product-grid">
                     <article class="product-card">
-                        <div class="product-img">
-                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tarte aux fraises">
-                        </div>
-                        <div class="product-info">
-                            <h3>Tarte aux Fraises</h3>
-                            <p class="product-desc">Pâte sablée, crème pâtissière et fraises fraîches de saison.</p>
-                            <span class="price">12,50 €</span>
-                        </div>
-                    </article>
-                    <article class="product-card">
-                        <div class="product-img">
-                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Éclair au chocolat">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Éclair au chocolat">
                         </div>
                         <div class="product-info">
                             <h3>Éclair au Chocolat</h3>
-                            <p class="product-desc">Choux moelleux, crème au chocolat noir et glaçage brillant.</p>
+                            <p>Chantilly légère et chocolat noir de couverture</p>
                             <span class="price">4,50 €</span>
                         </div>
                     </article>
+
                     <article class="product-card">
-                        <div class="product-img">
-                            <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Paris-Brest">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Tarte aux fraises">
+                        </div>
+                        <div class="product-info">
+                            <h3>Tarte aux Fraises</h3>
+                            <p>Fraises fraîches, crème d'amande et pâte sablée</p>
+                            <span class="price">12,00 €</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1587668178277-2952c1c870cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Paris-Brest">
                         </div>
                         <div class="product-info">
                             <h3>Paris-Brest</h3>
-                            <p class="product-desc">Bretzel craquant, praliné noisette et chantilly légère.</p>
-                            <span class="price">5,00 €</span>
+                            <p>Praliné noisette, choux croustillants et glaçage doré</p>
+                            <span class="price">6,50 €</span>
                         </div>
                     </article>
+
                     <article class="product-card">
-                        <div class="product-img">
-                            <img src="https://images.unsplash.com/photo-1626803775151-61d756612f97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Macarons assortis">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1579306194872-64d3b7bac5c8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Macarons">
                         </div>
                         <div class="product-info">
-                            <h3>Boîte de Macarons</h3>
-                            <p class="product-desc">Assortiment de 6 macarons aux parfums variés et élégants.</p>
+                            <h3>Coffret de Macarons</h3>
+                            <p>Assortiment de 12 macarons aux saveurs variées</p>
                             <span class="price">18,00 €</span>
                         </div>
                     </article>
@@ -88,37 +87,25 @@
             </div>
         </section>
 
-        <!-- Section À propos -->
-        <section id="apropos" class="about section-padding">
-            <div class="container about-container">
-                <div class="about-text">
-                    <h2>Notre Histoire</h2>
-                    <p>Fondée par une passionnée de la pâtisserie, « Douceur d'Or » est née d'une volonté de créer des desserts qui allient tradition et modernité. Chaque bouchée est une invitation au voyage, réalisée avec des produits frais et locaux.</p>
-                    <p>Nous croyons que la pâtisserie est un art qui doit être partagé. C'est pourquoi nous mettons tout notre savoir-faire au service de votre plaisir, que ce soit pour un moment de détente personnel ou pour célébrer vos plus belles occasions.</p>
-                    <a href="#contact" class="btn btn-outline">Nous contacter</a>
+        <section id="apropos" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="section-title">À Propos de Nous</h2>
+                    <p>Fondée par passion, <strong>Douceur d'Or</strong> est une maison de pâtisserie artisanale qui allie tradition française et créativité moderne.</p>
+                    <p>Chaque jour, nos artisans pâtissiers sélectionnent les meilleurs ingrédients pour vous offrir des créations uniques, alliant saveurs, textures et esthétique.</p>
+                    <p>Notre engagement : qualité, fraîcheur et amour du métier.</p>
                 </div>
                 <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pâtissier en train de travailler">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Pâtissier en train de travailler">
                 </div>
             </div>
         </section>
 
-        <!-- Section CTA Commander -->
-        <section class="cta-banner">
+        <section id="contact" class="contact">
             <div class="container">
-                <h2>Envie de vous régaler ?</h2>
-                <p>Commandez en ligne et faites-vous livrer chez vous.</p>
-                <button class="btn btn-primary btn-lg">Commander maintenant</button>
-            </div>
-        </section>
-
-        <!-- Section Contact -->
-        <section id="contact" class="contact section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Contact</h2>
-                    <p>N'hésitez pas à nous rendre visite ou à nous appeler</p>
-                </div>
+                <h2 class="section-title">Contactez-Nous</h2>
+                <p class="section-subtitle">Nous serons ravis de vous accueillir ou de répondre à vos questions</p>
+                
                 <div class="contact-info">
                     <div class="contact-item">
                         <h3>Téléphone</h3>
@@ -128,42 +115,18 @@
                         <h3>Adresse</h3>
                         <p>12 Rue de la Pâtisserie<br>75001 Paris, France</p>
                     </div>
-                    <div class="contact-item">
-                        <h3>Horaires</h3>
-                        <p>Lundi - Samedi : 8h00 - 19h00<br>Dimanche : Fermé</p>
-                    </div>
                 </div>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-logo">
-                <h3>Douceur d'Or</h3>
-                <p>L'excellence en pâtisserie</p>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2023 Douceur d'Or. Tous droits réservés.</p>
+                <p>Fait avec passion à Paris</p>
             </div>
-            <div class="footer-links">
-                <h4>Liens rapides</h4>
-                <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#produits">Produits</a></li>
-                    <li><a href="#apropos">À propos</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-            <div class="footer-social">
-                <h4>Suivez-nous</h4>
-                <div class="social-icons">
-                    <a href="#" aria-label="Facebook">f</a>
-                    <a href="#" aria-label="Instagram">ig</a>
-                </div>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2023 Douceur d'Or. Tous droits réservés.</p>
         </div>
     </footer>
-
 </body>
 </html>
