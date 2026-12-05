@@ -8,251 +8,71 @@
 </head>
 <body>
     <header class="header">
-        <div class="container">
-            <div class="logo">
-                <h1>Acme Corp</h1>
-            </div>
-            <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#apropos">À Propos</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
+        <nav class="navbar">
+            <div class="logo">Acme Corp</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
         <section id="accueil" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h2>Bienvenue chez Acme Corp</h2>
-                    <p>Nous transformons vos idées en solutions numériques performantes et durables. Comptez sur notre expertise pour propulser votre entreprise vers de nouveaux sommets.</p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Demander un devis</a>
-                        <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="apropos" class="about">
-            <div class="container">
-                <div class="section-header">
-                    <h3>À Propos de Nous</h3>
-                    <p>Une expertise de pointe au service de votre réussite</p>
-                </div>
-                <div class="about-content">
-                    <div class="about-text">
-                        <h4>Notre Histoire</h4>
-                        <p>Fondée en 2015, Acme Corp est devenue un acteur majeur dans le domaine des technologies innovantes. Notre équipe d'experts passionnés s'engage à fournir des solutions sur mesure qui répondent précisément aux besoins de nos clients.</p>
-                        <h4>Nos Valeurs</h4>
-                        <p>Intégrité, Innovation et Excellence sont les piliers sur lesquels repose notre entreprise. Nous croyons fermement que la collaboration et la transparence sont essentielles pour bâtir des relations durables avec nos partenaires.</p>
-                    </div>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number">500+</span>
-                            <span class="stat-label">Projets Réalisés</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">98%</span>
-                            <span class="stat-label">Clients Satisfaits</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">10+</span>
-                            <span class="stat-label">Années d'Expérience</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="hero-content">
+                <h1>Bienvenue chez Acme Corp</h1>
+                <p>Votre partenaire de confiance pour des solutions numériques modernes et innovantes.</p>
+                <a href="#contact" class="btn-primary">Contactez-nous</a>
             </div>
         </section>
 
         <section id="services" class="services">
-            <div class="container">
-                <div class="section-header">
-                    <h3>Nos Services</h3>
-                    <p>Solutions complètes pour tous vos besoins numériques</p>
+            <h2>Nos Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Développement Web</h3>
+                    <p>Création de sites web modernes, responsives et performantes adaptés à vos besoins spécifiques.</p>
                 </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">💻</div>
-                        <h4>Développement Web</h4>
-                        <p>Création de sites web modernes, responsives et performantes. De la conception à la mise en ligne, nous nous occupons de tout le processus.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">📱</div>
-                        <h4>Applications Mobiles</h4>
-                        <p>Développement d'applications mobiles natives et hybrides pour iOS et Android. Interfaces intuitives et performances optimales.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">☁️</div>
-                        <h4>Solutions Cloud</h4>
-                        <p>Migration, hébergement et gestion de vos infrastructures cloud. Scalabilité et sécurité garanties pour vos données critiques.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">🔒</div>
-                        <h4>Cybersécurité</h4>
-                        <p>Audit de sécurité, protection des données et conformité réglementaire. Protégez votre entreprise contre les menaces cybernétiques.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">📊</div>
-                        <h4>Analystique de Données</h4>
-                        <p>Transformation de vos données en insights actionnables. Tableaux de bord interactifs et rapports personnalisés.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">🤖</div>
-                        <h4>Intelligence Artificielle</h4>
-                        <p>Intégration de solutions IA pour automatiser vos processus et améliorer la prise de décision. Chatbots, reconnaissance d'images et plus encore.</p>
-                    </div>
+                <div class="service-card">
+                    <h3>Design UI/UX</h3>
+                    <p>Conception d'interfaces intuitives et attractives qui améliorent l'expérience utilisateur.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Marketing Digital</h3>
+                    <p>Stratégies marketing efficaces pour augmenter votre visibilité en ligne et générer des leads.</p>
                 </div>
             </div>
         </section>
 
-        <section id="temoignages" class="testimonials">
-            <div class="container">
-                <div class="section-header">
-                    <h3>Témoignages Clients</h3>
-                    <p>Ce que nos clients disent de nous</p>
-                </div>
-                <div class="testimonials-grid">
-                    <div class="testimonial-card">
-                        <div class="testimonial-text">
-                            "Acme Corp a complètement transformé notre présence en ligne. Leur équipe est professionnelle, réactive et les résultats ont dépassé nos attentes."
-                        </div>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h5>Marie Dupont</h5>
-                                <p>Directrice Marketing, TechStart</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-text">
-                            "Une collaboration exemplaire du début à la fin. Leur expertise technique et leur compréhension de nos besoins ont fait toute la différence."
-                        </div>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h5>Jean Martin</h5>
-                                <p>CEO, Global Solutions</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="testimonial-card">
-                        <div class="testimonial-text">
-                            "Leur solution cloud a réduit nos coûts d'infrastructure de 40% tout en améliorant la performance. Je recommande vivement Acme Corp."
-                        </div>
-                        <div class="testimonial-author">
-                            <div class="author-info">
-                                <h5>Sophie Bernard</h5>
-                                <p>CTO, DataFlow</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <section id="a-propos" class="about">
+            <h2>À Propos de Nous</h2>
+            <p>Acme Corp est une entreprise dynamique spécialisée dans les solutions digitales. Notre équipe d'experts passionnés s'engage à fournir des services de haute qualité à nos clients.</p>
         </section>
 
         <section id="contact" class="contact">
-            <div class="container">
-                <div class="section-header">
-                    <h3>Contactez-Nous</h3>
-                    <p>Discutons de votre prochain projet</p>
+            <h2>Contactez-Nous</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
                 </div>
-                <div class="contact-content">
-                    <form class="contact-form">
-                        <div class="form-group">
-                            <label for="nom">Nom Complet</label>
-                            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Adresse Email</label>
-                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="telephone">Téléphone</label>
-                            <input type="tel" id="telephone" name="telephone" placeholder="+33 1 23 45 67 89">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Envoyer le Message</button>
-                    </form>
-                    <div class="contact-info">
-                        <div class="info-item">
-                            <div class="info-icon">📍</div>
-                            <div class="info-text">
-                                <h5>Adresse</h5>
-                                <p>123 Avenue de la Tech<br>75001 Paris, France</p>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <div class="info-icon">📞</div>
-                            <div class="info-text">
-                                <h5>Téléphone</h5>
-                                <p>+33 1 23 45 67 89</p>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <div class="info-icon">✉️</div>
-                            <div class="info-text">
-                                <h5>Email</h5>
-                                <p>contact@acmecorp.com</p>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <div class="info-icon">🕒</div>
-                            <div class="info-text">
-                                <h5>Horaires</h5>
-                                <p>Lun - Ven: 9h00 - 18h00<br>Sam: 10h00 - 14h00</p>
-                            </div>
-                        </div>
-                    </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
                 </div>
-            </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Envoyer</button>
+            </form>
         </section>
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Acme Corp</h4>
-                    <p>Votre partenaire technologique de confiance pour une transformation numérique réussie.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Liens Rapides</h4>
-                    <ul>
-                        <li><a href="#accueil">Accueil</a></li>
-                        <li><a href="#apropos">À Propos</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#">Développement Web</a></li>
-                        <li><a href="#">Applications Mobiles</a></li>
-                        <li><a href="#">Solutions Cloud</a></li>
-                        <li><a href="#">Cybersécurité</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Suivez-Nous</h4>
-                    <div class="social-links">
-                        <a href="#" aria-label="LinkedIn">in</a>
-                        <a href="#" aria-label="Twitter">𝕏</a>
-                        <a href="#" aria-label="Facebook">f</a>
-                        <a href="#" aria-label="Instagram">📷</a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Acme Corp. Tous droits réservés.</p>
-            </div>
-        </div>
+        <p>&copy; 2023 Acme Corp. Tous droits réservés.</p>
     </footer>
 </body>
 </html>
