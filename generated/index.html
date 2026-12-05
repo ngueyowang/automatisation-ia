@@ -3,76 +3,320 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acme Corp - Solutions Innovantes</title>
+    <title>NovaTech - Solutions Technologiques Innovantes</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="header">
         <nav class="navbar">
-            <div class="logo">Acme Corp</div>
-            <ul class="nav-menu">
-                <li><a href="#accueil" class="nav-link">Accueil</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#a-propos" class="nav-link">À propos</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-icon">🚀</span>
+                    <span class="logo-text">NovaTech</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </nav>
     </header>
 
     <main>
         <section id="accueil" class="hero">
             <div class="hero-content">
-                <h1>Bienvenue chez Acme Corp</h1>
-                <p>Votre partenaire de confiance pour des solutions numériques modernes et innovantes.</p>
-                <a href="#contact" class="btn-primary">Contactez-nous</a>
+                <h1 class="hero-title">Transformez votre entreprise avec des solutions technologiques innovantes</h1>
+                <p class="hero-subtitle">NovaTech accompagne les entreprises dans leur transformation digitale avec des solutions sur mesure, performantes et fiables.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Demander un devis</a>
+                    <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-container">
+                    <div class="hero-placeholder">
+                        <span class="placeholder-icon">💻</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">250+</span>
+                        <span class="stat-label">Clients satisfaits</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Projets réalisés</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Années d'expérience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Taux de satisfaction</span>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="services" class="services">
-            <h2>Nos Services</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>Développement Web</h3>
-                    <p>Création de sites web modernes, responsives et performantes adaptés à vos besoins spécifiques.</p>
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nos Services</h2>
+                    <p class="section-subtitle">Des solutions complètes pour répondre à tous vos besoins technologiques</p>
                 </div>
-                <div class="service-card">
-                    <h3>Design UI/UX</h3>
-                    <p>Conception d'interfaces intuitives et attractives qui améliorent l'expérience utilisateur.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Marketing Digital</h3>
-                    <p>Stratégies marketing efficaces pour augmenter votre visibilité en ligne et générer des leads.</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🌐</div>
+                        <h3 class="service-title">Développement Web</h3>
+                        <p class="service-description">Création de sites web modernes, responsives et performantes adaptées à votre activité.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3 class="service-title">Applications Mobile</h3>
+                        <p class="service-description">Développement d'applications mobiles iOS et Android pour une expérience utilisateur optimale.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">☁️</div>
+                        <h3 class="service-title">Cloud & Hébergement</h3>
+                        <p class="service-description">Solutions d'hébergement sécurisées et scalables pour vos applications web et mobiles.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📊</div>
+                        <h3 class="service-title">Data & Analytics</h3>
+                        <p class="service-description">Analyse de données et tableaux de bord pour une prise de décision éclairée.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🔒</div>
+                        <h3 class="service-title">Cybersécurité</h3>
+                        <p class="service-description">Protection de vos systèmes et données contre les menaces cybernétiques.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3 class="service-title">Design UI/UX</h3>
+                        <p class="service-description">Interfaces utilisateur intuitives et expériences mémorables pour vos produits digitaux.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="a-propos" class="about">
-            <h2>À Propos de Nous</h2>
-            <p>Acme Corp est une entreprise dynamique spécialisée dans les solutions digitales. Notre équipe d'experts passionnés s'engage à fournir des services de haute qualité à nos clients.</p>
+        <section id="apropos" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <div class="about-img-container">
+                            <div class="about-placeholder">
+                                <span class="placeholder-icon">🏢</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <h2 class="section-title">À propos de NovaTech</h2>
+                        <p class="about-text">Fondée en 2014, NovaTech est une agence spécialisée dans le développement de solutions technologiques innovantes. Notre équipe d'experts passionnés met son savoir-faire à votre service pour transformer vos idées en produits digitaux performants.</p>
+                        <p class="about-text">Notre mission est simple : aider les entreprises à se digitaliser efficacement tout en garantissant la qualité et la satisfaction client. Nous croyons en une collaboration étroite avec nos clients pour comprendre leurs besoins et livrer des solutions qui dépassent leurs attentes.</p>
+                        <ul class="about-features">
+                            <li><span class="feature-icon">✓</span> Équipe d'experts certifiés</li>
+                            <li><span class="feature-icon">✓</span> Approche agile et transparente</li>
+                            <li><span class="feature-icon">✓</span> Support technique 24/7</li>
+                            <li><span class="feature-icon">✓</span> Garantie de qualité</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">En savoir plus</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="temoignages" class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Témoignages Clients</h2>
+                    <p class="section-subtitle">Ce que disent nos clients de notre travail</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"NovaTech a transformé notre présence en ligne. Le site web qu'ils ont développé est magnifique et a augmenté nos conversions de 40%. Une équipe professionnelle et réactive."</p>
+                            <div class="testimonial-author">
+                                <div class="author-initials">MC</div>
+                                <div class="author-info">
+                                    <span class="author-name">Marie Dupont</span>
+                                    <span class="author-title">Directrice Marketing, E-commerce Pro</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"L'application mobile développée par NovaTech a révolutionné notre relation client. L'interface est intuitive et les performances sont excellentes. Je recommande vivement."</p>
+                            <div class="testimonial-author">
+                                <div class="author-initials">JP</div>
+                                <div class="author-info">
+                                    <span class="author-name">Jean Laurent</span>
+                                    <span class="author-title">CEO, TechStart</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"Un accompagnement de A à Z. De la conception à la mise en production, NovaTech a su répondre à toutes nos exigences. Leur expertise en cybersécurité nous a été précieuse."</p>
+                            <div class="testimonial-author">
+                                <div class="author-initials">SB</div>
+                                <div class="author-info">
+                                    <span class="author-name">Sophie Bernard</span>
+                                    <span class="author-title">CTO, FinanceBank</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="contact" class="contact">
-            <h2>Contactez-Nous</h2>
-            <form class="contact-form">
-                <div class="form-group">
-                    <label for="nom">Nom</label>
-                    <input type="text" id="nom" name="nom" required>
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Contactez-nous</h2>
+                    <p class="section-subtitle">Parlons de votre projet</p>
                 </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Informations de contact</h3>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div class="contact-text">
+                                <span class="contact-label">Adresse</span>
+                                <span class="contact-value">123 Avenue de l'Innovation<br>75001 Paris, France</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">contact@novatech.fr</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div class="contact-text">
+                                <span class="contact-label">Téléphone</span>
+                                <span class="contact-value">+33 1 23 45 67 89</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕐</span>
+                            <div class="contact-text">
+                                <span class="contact-label">Horaires</span>
+                                <span class="contact-value">Lun-Ven: 9h-18h<br>Sam: 10h-14h</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="nom">Nom complet *</label>
+                                <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="telephone">Téléphone</label>
+                                <input type="tel" id="telephone" name="telephone" placeholder="+33 6 12 34 56 78">
+                            </div>
+                            <div class="form-group">
+                                <label for="sujet">Sujet *</label>
+                                <select id="sujet" name="sujet" required>
+                                    <option value="">Sélectionnez un sujet</option>
+                                    <option value="dev-web">Développement Web</option>
+                                    <option value="app-mobile">Application Mobile</option>
+                                    <option value="cloud">Cloud & Hébergement</option>
+                                    <option value="data">Data & Analytics</option>
+                                    <option value="securite">Cybersécurité</option>
+                                    <option value="design">Design UI/UX</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre projet..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+                        </form>
+                    </div>
                 </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-                <button type="submit" class="btn-primary">Envoyer</button>
-            </form>
+            </div>
         </section>
     </main>
 
     <footer class="footer">
-        <p>&copy; 2023 Acme Corp. Tous droits réservés.</p>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🚀</span>
+                        <span class="logo-text">NovaTech</span>
+                    </div>
+                    <p class="footer-description">Solutions technologiques innovantes pour transformer votre entreprise et accélérer votre croissance digitale.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Twitter">t</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="Instagram">ig</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Développement Web</a></li>
+                        <li><a href="#services">Applications Mobile</a></li>
+                        <li><a href="#services">Cloud & Hébergement</a></li>
+                        <li><a href="#services">Data & Analytics</a></li>
+                        <li><a href="#services">Cybersécurité</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Entreprise</h4>
+                    <ul class="footer-links">
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#temoignages">Témoignages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-newsletter-text">Abonnez-vous à notre newsletter pour recevoir nos dernières actualités.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit" class="btn btn-primary">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 NovaTech. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">CGU</a>
+                </div>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
