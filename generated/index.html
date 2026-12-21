@@ -3,70 +3,260 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site Web Générique</title>
+    <title>NovaTech - Informatique & Digital</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <nav>
+
+    <header class="header">
+        <div class="container">
             <div class="logo">
-                <h1>Logo</h1>
+                <span class="logo-icon">NT</span>
+                <span class="logo-text">Nova<span class="highlight">Tech</span></span>
             </div>
-            <ul class="nav-links">
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+            
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#apropos" class="nav-link">À Propos</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
     </header>
 
     <main>
+        <!-- Section Hero -->
         <section id="accueil" class="hero">
-            <h2>Bienvenue sur notre site</h2>
-            <p>Ceci est un message de texte générique. Veuillez fournir des détails spécifiques pour créer un site conforme à vos besoins.</p>
-            <a href="#contact" class="btn">En savoir plus</a>
-        </section>
-
-        <section id="services" class="services">
-            <h3>Nos Services</h3>
-            <div class="service-grid">
-                <div class="service-item">
-                    <h4>Service 1</h4>
-                    <p>Description du service 1.</p>
+            <div class="container hero-content">
+                <h1 class="hero-title">Solutions Informatiques &<br><span class="highlight">Digital</span></h1>
+                <p class="hero-subtitle">NovaTech accompagne les entreprises dans leur transformation digitale avec des solutions sur mesure, performantes et innovantes.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Demander un Devis</a>
+                    <a href="#services" class="btn btn-secondary">Nos Services</a>
                 </div>
-                <div class="service-item">
-                    <h4>Service 2</h4>
-                    <p>Description du service 2.</p>
-                </div>
-                <div class="service-item">
-                    <h4>Service 3</h4>
-                    <p>Description du service 3.</p>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="window-body">
+                        <p class="code-line"><span class="code-keyword">const</span> <span class="code-var">solution</span> = <span class="code-string">"NovaTech"</span>;</p>
+                        <p class="code-line"><span class="code-var">solution</span>.<span class="code-method">executer</span>(<span class="code-var">votre_projet</span>);</p>
+                        <p class="code-line"><span class="code-comment">// Succès garanti 🚀</span></p>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Section Services -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nos <span class="highlight">Services</span></h2>
+                    <p class="section-subtitle">Des compétences pointues pour répondre à tous vos besoins technologiques.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Développement Web</h3>
+                        <p>Création de sites vitrines, e-commerce et applications web modernes, rapides et sécurisés.</p>
+                        <a href="#contact" class="service-link">En savoir plus →</a>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Applications Mobiles</h3>
+                        <p>Développement d'applications iOS et Android natives ou hybrides pour toucher vos utilisateurs.</p>
+                        <a href="#contact" class="service-link">En savoir plus →</a>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>Design UI/UX</h3>
+                        <p>Conception d'interfaces intuitives et esthétiques qui convertissent vos visiteurs en clients.</p>
+                        <a href="#contact" class="service-link">En savoir plus →</a>
+                    </article>
+                    
+                    <article class="service-card">
+                        <div class="service-icon">🔒</div>
+                        <h3>Sécurité & Maintenance</h3>
+                        <p>Protection de vos données, sauvegardes régulières et maintenance préventive de vos systèmes.</p>
+                        <a href="#contact" class="service-link">En savoir plus →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À Propos -->
+        <section id="apropos" class="about">
+            <div class="container about-content">
+                <div class="about-text">
+                    <h2 class="section-title">À Propos de <span class="highlight">NovaTech</span></h2>
+                    <p>Depuis 2015, NovaTech est votre partenaire de confiance dans le monde du numérique. Notre équipe d'experts passionnés met son savoir-faire à votre service pour transformer vos idées en réalités digitales.</p>
+                    <ul class="about-features">
+                        <li>✅ Plus de 150 projets réalisés avec succès</li>
+                        <li>✅ Support technique 7j/7</li>
+                        <li>✅ Technologies de pointe (React, Node.js, Python)</li>
+                        <li>✅ Approche agile et transparente</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Travaillons Ensemble</a>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <h3>150+</h3>
+                        <p>Projets Livrés</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>98%</h3>
+                        <p>Clients Satisfaits</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>10+</h3>
+                        <p>Années d'Expérience</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
         <section id="contact" class="contact">
-            <h3>Contactez-nous</h3>
-            <form>
-                <div class="form-group">
-                    <label for="nom">Nom</label>
-                    <input type="text" id="nom" name="nom" placeholder="Votre nom">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Contactez-<span class="highlight">Nous</span></h2>
+                    <p class="section-subtitle">Parlons de votre projet. Réponse garantie sous 24h.</p>
                 </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Votre email">
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Informations</h3>
+                        <p>📍 123 Avenue de l'Innovation, Paris</p>
+                        <p>📞 +33 1 23 45 67 89</p>
+                        <p>📧 contact@novatech.fr</p>
+                        <p>🕒 Lun - Ven : 9h - 18h</p>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" placeholder="Décrivez votre besoin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Envoyer le Message</button>
+                    </form>
                 </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" placeholder="Votre message"></textarea>
-                </div>
-                <button type="submit" class="btn">Envoyer</button>
-            </form>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2023 Mon Site Web. Tous droits réservés.</p>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo footer-logo">
+                    <span class="logo-icon">NT</span>
+                    <span class="logo-text">Nova<span class="highlight">Tech</span></span>
+                </div>
+                <p>Votre partenaire digital de confiance pour l'innovation et la performance.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À Propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Développement Web</a></li>
+                    <li><a href="#services">Apps Mobiles</a></li>
+                    <li><a href="#services">Design UI/UX</a></li>
+                    <li><a href="#services">Sécurité</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Légal</h4>
+                <ul>
+                    <li><a href="#">Mentions Légales</a></li>
+                    <li><a href="#">Politique de Confidentialité</a></li>
+                    <li><a href="#">CGU</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 NovaTech. Tous droits réservés.</p>
+        </div>
     </footer>
+
+    <button id="backToTop" title="Retour en haut">↑</button>
+
+    <script>
+        // Menu Mobile Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        // Close menu on link click (mobile)
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Form Submission (Demo)
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Merci pour votre message ! Nous vous répondrons très vite.');
+            contactForm.reset();
+        });
+    </script>
 </body>
 </html>
