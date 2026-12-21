@@ -3,260 +3,195 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NovaTech - Informatique & Digital</title>
+    <title>Élégance Fashion - Boutique de Vêtements Féminins</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
     <header class="header">
-        <div class="container">
+        <nav class="navbar">
             <div class="logo">
-                <span class="logo-icon">NT</span>
-                <span class="logo-text">Nova<span class="highlight">Tech</span></span>
+                <h1>Élégance Fashion</h1>
             </div>
-            
-            <nav class="nav" id="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#apropos" class="nav-link">À Propos</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#nouveautes">Nouveautés</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <!-- Section Hero -->
         <section id="accueil" class="hero">
-            <div class="container hero-content">
-                <h1 class="hero-title">Solutions Informatiques &<br><span class="highlight">Digital</span></h1>
-                <p class="hero-subtitle">NovaTech accompagne les entreprises dans leur transformation digitale avec des solutions sur mesure, performantes et innovantes.</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Demander un Devis</a>
-                    <a href="#services" class="btn btn-secondary">Nos Services</a>
-                </div>
+            <div class="hero-content">
+                <h2>La Mode Féminine dans Tout son Éclat</h2>
+                <p>Découvrez notre sélection exclusive de vêtements conçus pour les femmes qui recherchent l'élégance et le confort au quotidien.</p>
+                <a href="#collections" class="btn-primary">Découvrir nos collections</a>
             </div>
-            <div class="hero-visual">
-                <div class="code-window">
-                    <div class="window-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                    </div>
-                    <div class="window-body">
-                        <p class="code-line"><span class="code-keyword">const</span> <span class="code-var">solution</span> = <span class="code-string">"NovaTech"</span>;</p>
-                        <p class="code-line"><span class="code-var">solution</span>.<span class="code-method">executer</span>(<span class="code-var">votre_projet</span>);</p>
-                        <p class="code-line"><span class="code-comment">// Succès garanti 🚀</span></p>
-                    </div>
-                </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/600x400/FFD700/FFFFFF?text=Élégance+Fashion" alt="Collection principale Élégance Fashion">
             </div>
         </section>
 
-        <!-- Section Services -->
-        <section id="services" class="services">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Nos <span class="highlight">Services</span></h2>
-                    <p class="section-subtitle">Des compétences pointues pour répondre à tous vos besoins technologiques.</p>
-                </div>
-                
-                <div class="services-grid">
-                    <article class="service-card">
-                        <div class="service-icon">💻</div>
-                        <h3>Développement Web</h3>
-                        <p>Création de sites vitrines, e-commerce et applications web modernes, rapides et sécurisés.</p>
-                        <a href="#contact" class="service-link">En savoir plus →</a>
-                    </article>
-                    
-                    <article class="service-card">
-                        <div class="service-icon">📱</div>
-                        <h3>Applications Mobiles</h3>
-                        <p>Développement d'applications iOS et Android natives ou hybrides pour toucher vos utilisateurs.</p>
-                        <a href="#contact" class="service-link">En savoir plus →</a>
-                    </article>
-                    
-                    <article class="service-card">
-                        <div class="service-icon">🎨</div>
-                        <h3>Design UI/UX</h3>
-                        <p>Conception d'interfaces intuitives et esthétiques qui convertissent vos visiteurs en clients.</p>
-                        <a href="#contact" class="service-link">En savoir plus →</a>
-                    </article>
-                    
-                    <article class="service-card">
-                        <div class="service-icon">🔒</div>
-                        <h3>Sécurité & Maintenance</h3>
-                        <p>Protection de vos données, sauvegardes régulières et maintenance préventive de vos systèmes.</p>
-                        <a href="#contact" class="service-link">En savoir plus →</a>
-                    </article>
-                </div>
+        <section id="collections" class="collections">
+            <div class="section-title">
+                <h2>Nos Collections</h2>
+                <p>Des tenues pensées pour chaque occasion</p>
+            </div>
+            <div class="collection-grid">
+                <article class="collection-card">
+                    <img src="https://via.placeholder.com/300x400/FFB6C1/FFFFFF?text=Robes" alt="Collection de robes">
+                    <div class="card-content">
+                        <h3>Robes</h3>
+                        <p>Des robes élégantes pour toutes les occasions, du bureau aux soirées.</p>
+                        <a href="#" class="btn-secondary">Voir la collection</a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <img src="https://via.placeholder.com/300x400/98FB98/FFFFFF?text=Blouses" alt="Collection de blouses">
+                    <div class="card-content">
+                        <h3>Blouses</h3>
+                        <p>Des blouses raffinées qui allient style et confort pour le quotidien.</p>
+                        <a href="#" class="btn-secondary">Voir la collection</a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <img src="https://via.placeholder.com/300x400/87CEFA/FFFFFF?text=Pantalons" alt="Collection de pantalons">
+                    <div class="card-content">
+                        <h3>Pantalons</h3>
+                        <p>Des pantalons modernes et élégants qui s'adaptent à toutes les silhouettes.</p>
+                        <a href="#" class="btn-secondary">Voir la collection</a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <img src="https://via.placeholder.com/300x400/9400D3/FFFFFF?text=Manteaux" alt="Collection de manteaux">
+                    <div class="card-content">
+                        <h3>Manteaux</h3>
+                        <p>Des manteaux chaleureux et stylés pour affronter le froid avec élégance.</p>
+                        <a href="#" class="btn-secondary">Voir la collection</a>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Section À Propos -->
-        <section id="apropos" class="about">
-            <div class="container about-content">
-                <div class="about-text">
-                    <h2 class="section-title">À Propos de <span class="highlight">NovaTech</span></h2>
-                    <p>Depuis 2015, NovaTech est votre partenaire de confiance dans le monde du numérique. Notre équipe d'experts passionnés met son savoir-faire à votre service pour transformer vos idées en réalités digitales.</p>
-                    <ul class="about-features">
-                        <li>✅ Plus de 150 projets réalisés avec succès</li>
-                        <li>✅ Support technique 7j/7</li>
-                        <li>✅ Technologies de pointe (React, Node.js, Python)</li>
-                        <li>✅ Approche agile et transparente</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-primary">Travaillons Ensemble</a>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-box">
-                        <h3>150+</h3>
-                        <p>Projets Livrés</p>
+        <section id="nouveautes" class="nouveautes">
+            <div class="section-title">
+                <h2>Nos Nouveautés</h2>
+                <p>Les dernières tendances de la saison</p>
+            </div>
+            <div class="new-arrivals-grid">
+                <article class="new-item">
+                    <img src="https://via.placeholder.com/300x300/FF69B4/FFFFFF?text=Nouveauté+1" alt="Nouvelle robe en soie">
+                    <div class="item-content">
+                        <h3>Nouvelle Robe en Soie</h3>
+                        <span class="price">89,90 €</span>
+                        <a href="#" class="btn-small">Ajouter au panier</a>
                     </div>
-                    <div class="stat-box">
-                        <h3>98%</h3>
-                        <p>Clients Satisfaits</p>
+                </article>
+                <article class="new-item">
+                    <img src="https://via.placeholder.com/300x300/DA70D6/FFFFFF?text=Nouveauté+2" alt="Nouvelle blouse en satin">
+                    <div class="item-content">
+                        <h3>Nouvelle Blouse en Satin</h3>
+                        <span class="price">59,90 €</span>
+                        <a href="#" class="btn-small">Ajouter au panier</a>
                     </div>
-                    <div class="stat-box">
-                        <h3>10+</h3>
-                        <p>Années d'Expérience</p>
+                </article>
+                <article class="new-item">
+                    <img src="https://via.placeholder.com/300x300/BC8F8F/FFFFFF?text=Nouveauté+3" alt="Nouveau tailleur">
+                    <div class="item-content">
+                        <h3>Nouveau Tailleur Élégant</h3>
+                        <span class="price">149,90 €</span>
+                        <a href="#" class="btn-small">Ajouter au panier</a>
                     </div>
-                </div>
+                </article>
+                <article class="new-item">
+                    <img src="https://via.placeholder.com/300x300/FFEBCD/FFFFFF?text=Nouveauté+4" alt="Nouvelle jupe midi">
+                    <div class="item-content">
+                        <h3>Nouvelle Jupe Midi</h3>
+                        <span class="price">49,90 €</span>
+                        <a href="#" class="btn-small">Ajouter au panier</a>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Section Contact -->
         <section id="contact" class="contact">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Contactez-<span class="highlight">Nous</span></h2>
-                    <p class="section-subtitle">Parlons de votre projet. Réponse garantie sous 24h.</p>
+            <div class="section-title">
+                <h2>Contactez-Nous</h2>
+                <p>Nous sommes à votre écoute</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Boutique Élégance Fashion</h3>
+                    <p><strong>Adresse :</strong><br>
+                    123 Avenue de la Mode<br>
+                    75001 Paris, France</p>
+                    <p><strong>Téléphone :</strong><br>
+                    +33 1 23 45 67 89</p>
+                    <p><strong>Email :</strong><br>
+                    contact@elegance-fashion.fr</p>
+                    <p><strong>Horaires :</strong><br>
+                    Lundi - Vendredi : 10h - 19h<br>
+                    Samedi : 10h - 18h<br>
+                    Dimanche : Fermé</p>
                 </div>
-                
-                <div class="contact-wrapper">
-                    <div class="contact-info">
-                        <h3>Informations</h3>
-                        <p>📍 123 Avenue de l'Innovation, Paris</p>
-                        <p>📞 +33 1 23 45 67 89</p>
-                        <p>📧 contact@novatech.fr</p>
-                        <p>🕒 Lun - Ven : 9h - 18h</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
                     </div>
-                    
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Nom Complet</label>
-                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Sujet</label>
-                            <input type="text" id="subject" name="subject" placeholder="Décrivez votre besoin" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary full-width">Envoyer le Message</button>
-                    </form>
-                </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Sélectionnez un sujet</option>
+                            <option value="commande">Commande</option>
+                            <option value="retour">Retour/Échange</option>
+                            <option value="conseil">Conseil de style</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Envoyer le message</button>
+                </form>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-col">
-                <div class="logo footer-logo">
-                    <span class="logo-icon">NT</span>
-                    <span class="logo-text">Nova<span class="highlight">Tech</span></span>
-                </div>
-                <p>Votre partenaire digital de confiance pour l'innovation et la performance.</p>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Élégance Fashion</h3>
+                <p>La boutique de référence pour la mode féminine élégante et tendance.</p>
             </div>
-            
-            <div class="footer-col">
-                <h4>Liens Rapides</h4>
+            <div class="footer-section">
+                <h3>Liens Utiles</h3>
                 <ul>
                     <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#apropos">À Propos</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#nouveautes">Nouveautés</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
-            
-            <div class="footer-col">
-                <h4>Services</h4>
+            <div class="footer-section">
+                <h3>Informations</h3>
                 <ul>
-                    <li><a href="#services">Développement Web</a></li>
-                    <li><a href="#services">Apps Mobiles</a></li>
-                    <li><a href="#services">Design UI/UX</a></li>
-                    <li><a href="#services">Sécurité</a></li>
-                </ul>
-            </div>
-            
-            <div class="footer-col">
-                <h4>Légal</h4>
-                <ul>
-                    <li><a href="#">Mentions Légales</a></li>
-                    <li><a href="#">Politique de Confidentialité</a></li>
-                    <li><a href="#">CGU</a></li>
+                    <li><a href="#">Livraison & Retours</a></li>
+                    <li><a href="#">Guide des tailles</a></li>
+                    <li><a href="#">CGV</a></li>
+                    <li><a href="#">Mentions légales</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2023 NovaTech. Tous droits réservés.</p>
+            <p>&copy; 2024 Élégance Fashion. Tous droits réservés.</p>
         </div>
     </footer>
-
-    <button id="backToTop" title="Retour en haut">↑</button>
-
-    <script>
-        // Menu Mobile Toggle
-        const hamburger = document.getElementById('hamburger');
-        const navMenu = document.getElementById('nav-menu');
-
-        hamburger.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            hamburger.classList.toggle('active');
-        });
-
-        // Close menu on link click (mobile)
-        document.querySelectorAll('.nav-link').forEach(link => {
-            link.addEventListener('click', () => {
-                navMenu.classList.remove('active');
-                hamburger.classList.remove('active');
-            });
-        });
-
-        // Back to Top Button
-        const backToTopBtn = document.getElementById('backToTop');
-        
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 300) {
-                backToTopBtn.classList.add('visible');
-            } else {
-                backToTopBtn.classList.remove('visible');
-            }
-        });
-
-        backToTopBtn.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // Form Submission (Demo)
-        const contactForm = document.getElementById('contactForm');
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            alert('Merci pour votre message ! Nous vous répondrons très vite.');
-            contactForm.reset();
-        });
-    </script>
 </body>
 </html>
