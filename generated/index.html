@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>V - Bien-être & Équilibre</title>
+    <title>Site Web Professionnel</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo">V</div>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#">MonSite</a>
+            </div>
             <ul class="nav-links">
                 <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#apropos">À Propos</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#apropos">À Propos</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -22,98 +24,57 @@
     <main>
         <section id="accueil" class="hero">
             <div class="hero-content">
-                <h1>Bienvenue chez V</h1>
-                <p>Pour votre bien-être, votre équilibre et votre sérénité.</p>
-                <a href="#services" class="btn-primary">Découvrir nos services</a>
-            </div>
-            <div class="hero-image">
-                <img src="https://via.placeholder.com/600x400" alt="Illustration bien-être">
-            </div>
-        </section>
-
-        <section id="apropos" class="about">
-            <div class="about-content">
-                <h2>À Propos de Nous</h2>
-                <p>Chez V, nous croyons que le bien-être est essentiel pour une vie épanouie. Notre mission est de vous accompagner dans votre quête d'équilibre à travers des services personnalisés et de haute qualité.</p>
-                <p>Notre équipe d'experts est dédiée à vous offrir une expérience unique, alliant savoir-faire, écoute et professionnalisme.</p>
-            </div>
-            <div class="about-image">
-                <img src="https://via.placeholder.com/500x400" alt="Notre équipe">
+                <h1>Bienvenue sur MonSite</h1>
+                <p>Un site web moderne, professionnel et entièrement responsive.</p>
+                <a href="#contact" class="btn-primary">Nous Contacter</a>
             </div>
         </section>
 
         <section id="services" class="services">
-            <div class="section-title">
-                <h2>Nos Services</h2>
-                <p>Découvrez notre gamme de services dédiée à votre bien-être.</p>
-            </div>
+            <h2>Nos Services</h2>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">🧘</div>
-                    <h3>Séances de Relaxation</h3>
-                    <p>Des séances personnalisées pour vous aider à relâcher les tensions et retrouver la sérénité.</p>
+                    <h3>Service 1</h3>
+                    <p>Description du premier service offert par notre entreprise.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">💆</div>
-                    <h3>Massages Thérapeutiques</h3>
-                    <p>Des massages adaptés à vos besoins pour soulager les douleurs et améliorer votre bien-être.</p>
+                    <h3>Service 2</h3>
+                    <p>Description du deuxième service offert par notre entreprise.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🌿</div>
-                    <h3>Coaching Bien-être</h3>
-                    <p>Un accompagnement personnalisé pour vous aider à atteindre vos objectifs de bien-être.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🍎</div>
-                    <h3>Nutrition Équilibrée</h3>
-                    <p>Des conseils nutritionnels sur mesure pour une alimentation saine et équilibrée.</p>
+                    <h3>Service 3</h3>
+                    <p>Description du troisième service offert par notre entreprise.</p>
                 </div>
             </div>
         </section>
 
+        <section id="apropos" class="about">
+            <h2>À Propos</h2>
+            <p>Notre entreprise est spécialisée dans la création de solutions web innovantes et performantes. Nous mettons notre expertise à votre service pour réaliser vos projets digitaux.</p>
+        </section>
+
         <section id="contact" class="contact">
-            <div class="section-title">
-                <h2>Contactez-nous</h2>
-                <p>N'hésitez pas à nous écrire pour toute question ou demande de rendez-vous.</p>
-            </div>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <h3>Informations</h3>
-                    <p><strong>Adresse :</strong> 123 Rue du Bien-être, 75000 Paris</p>
-                    <p><strong>Téléphone :</strong> +33 1 23 45 67 89</p>
-                    <p><strong>Email :</strong> contact@v-bienetre.fr</p>
-                    <p><strong>Horaires :</strong> Lundi - Samedi : 9h - 19h</p>
+            <h2>Contact</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <label for="nom">Nom</label>
-                        <input type="text" id="nom" name="nom" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-primary">Envoyer</button>
-                </form>
-            </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Envoyer</button>
+            </form>
         </section>
     </main>
 
     <footer>
-        <div class="footer-content">
-            <div class="footer-logo">V</div>
-            <p>&copy; 2023 V - Bien-être & Équilibre. Tous droits réservés.</p>
-            <div class="footer-links">
-                <a href="#accueil">Accueil</a>
-                <a href="#apropos">À Propos</a>
-                <a href="#services">Services</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </div>
+        <p>&copy; 2024 MonSite. Tous droits réservés.</p>
     </footer>
 </body>
 </html>
